@@ -32,12 +32,18 @@ reproducible dataset notes are in
 ## Quick start
 
 ```bash
+git clone https://github.com/pit2419/at3d-s3d-lidar.git
+cd at3d-s3d-lidar
 python -m pip install numpy zstandard lz4 blosc2 h5py zarr numcodecs numba blake3 psutil
 cd at3d_prototype
 python test_at3d.py
 python test_structured.py
 python test_public_api.py
 ```
+
+If you are only interested in the S3D compressor, start with the focused
+repository <https://github.com/pit2419/s3d-lossless>; this repository is for
+the complete AT3D/S3D/LiDAR research and comparison work.
 
 The S3D public API is described in
 [`at3d_prototype/s3d.py`](at3d_prototype/s3d.py); the S3D V1 format is in
