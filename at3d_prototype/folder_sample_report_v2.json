@@ -1,0 +1,1082 @@
+{
+  "folder": "H:\\实验室\\线路解析\\小袁最终版",
+  "all_files": 81034,
+  "all_bytes": 34060390801,
+  "sample_files": 62,
+  "sample_bytes": 25163944,
+  "config": {
+    "unit": "byte",
+    "shape": [
+      64,
+      64,
+      64
+    ],
+    "modes": [
+      "NONE_FILTER",
+      "XOR_X",
+      "XOR_Y",
+      "XOR_Z",
+      "XOR_XYZ",
+      "DICT_3D"
+    ],
+    "codecs": [
+      "zlib",
+      "lzma",
+      "bz2",
+      "zstd"
+    ]
+  },
+  "total": {
+    "raw": 25163944,
+    "plain": 17038892,
+    "at3d": 16967478,
+    "plain_saving_pct": 32.28846797624411,
+    "at3d_saving_pct": 32.57226291713254
+  },
+  "mode_counts": {
+    "WHOLE": 62
+  },
+  "by_extension": {
+    ".js": {
+      "n": 2,
+      "raw": 35014,
+      "plain": 10244,
+      "at3d": 10342,
+      "modes": {
+        "WHOLE": 2
+      }
+    },
+    ".csv": {
+      "n": 2,
+      "raw": 349756,
+      "plain": 11374,
+      "at3d": 11472,
+      "modes": {
+        "WHOLE": 2
+      }
+    },
+    ".png": {
+      "n": 8,
+      "raw": 8511432,
+      "plain": 8309943,
+      "at3d": 8310335,
+      "modes": {
+        "WHOLE": 8
+      }
+    },
+    ".json": {
+      "n": 4,
+      "raw": 1707530,
+      "plain": 26560,
+      "at3d": 26756,
+      "modes": {
+        "WHOLE": 4
+      }
+    },
+    ".jsonl": {
+      "n": 3,
+      "raw": 87521,
+      "plain": 14527,
+      "at3d": 14674,
+      "modes": {
+        "WHOLE": 3
+      }
+    },
+    ".docx": {
+      "n": 6,
+      "raw": 5714096,
+      "plain": 5545425,
+      "at3d": 5545719,
+      "modes": {
+        "WHOLE": 6
+      }
+    },
+    ".py": {
+      "n": 3,
+      "raw": 70971,
+      "plain": 22178,
+      "at3d": 22325,
+      "modes": {
+        "WHOLE": 3
+      }
+    },
+    ".pyc": {
+      "n": 1,
+      "raw": 5216,
+      "plain": 3220,
+      "at3d": 3269,
+      "modes": {
+        "WHOLE": 1
+      }
+    },
+    ".xlsx": {
+      "n": 6,
+      "raw": 106943,
+      "plain": 96333,
+      "at3d": 96627,
+      "modes": {
+        "WHOLE": 6
+      }
+    },
+    ".log": {
+      "n": 2,
+      "raw": 24660,
+      "plain": 3491,
+      "at3d": 3589,
+      "modes": {
+        "WHOLE": 2
+      }
+    },
+    ".txt": {
+      "n": 2,
+      "raw": 37646,
+      "plain": 9740,
+      "at3d": 9838,
+      "modes": {
+        "WHOLE": 2
+      }
+    },
+    ".dll": {
+      "n": 3,
+      "raw": 5907264,
+      "plain": 1824868,
+      "at3d": 1750595,
+      "modes": {
+        "WHOLE": 3
+      }
+    },
+    ".cat": {
+      "n": 1,
+      "raw": 643161,
+      "plain": 189383,
+      "at3d": 189432,
+      "modes": {
+        "WHOLE": 1
+      }
+    },
+    ".exe": {
+      "n": 2,
+      "raw": 204848,
+      "plain": 98692,
+      "at3d": 98790,
+      "modes": {
+        "WHOLE": 2
+      }
+    },
+    ".pyd": {
+      "n": 2,
+      "raw": 1172016,
+      "plain": 307952,
+      "at3d": 308018,
+      "modes": {
+        "WHOLE": 2
+      }
+    },
+    ".md": {
+      "n": 1,
+      "raw": 4324,
+      "plain": 2280,
+      "at3d": 2329,
+      "modes": {
+        "WHOLE": 1
+      }
+    },
+    ".css": {
+      "n": 1,
+      "raw": 10743,
+      "plain": 2957,
+      "at3d": 3006,
+      "modes": {
+        "WHOLE": 1
+      }
+    },
+    ".jpg": {
+      "n": 12,
+      "raw": 568847,
+      "plain": 558985,
+      "at3d": 559573,
+      "modes": {
+        "WHOLE": 12
+      }
+    },
+    ".bat": {
+      "n": 1,
+      "raw": 1956,
+      "plain": 740,
+      "at3d": 789,
+      "modes": {
+        "WHOLE": 1
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\new_cluster_view.js",
+      "ext": ".js",
+      "size": 8503,
+      "plain": 3152,
+      "plain_choice": "lzma",
+      "at3d": 3201,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\out\\analysis_data.csv",
+      "ext": ".csv",
+      "size": 346273,
+      "plain": 9838,
+      "plain_choice": "bz2",
+      "at3d": 9887,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "bz2": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\out\\fig\\fig6_1_product.png",
+      "ext": ".png",
+      "size": 125176,
+      "plain": 112316,
+      "plain_choice": "zstd19",
+      "at3d": 112365,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\out\\fu_capabilities.json",
+      "ext": ".json",
+      "size": 9734,
+      "plain": 1850,
+      "plain_choice": "zstd19",
+      "at3d": 1899,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\out\\fu_units.csv",
+      "ext": ".csv",
+      "size": 3483,
+      "plain": 1536,
+      "plain_choice": "lzma",
+      "at3d": 1585,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\out\\toll_vlm_check.jsonl",
+      "ext": ".jsonl",
+      "size": 20664,
+      "plain": 4907,
+      "plain_choice": "bz2",
+      "at3d": 4956,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "bz2": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\out\\方案_v1_改前_20261208.docx",
+      "ext": ".docx",
+      "size": 36797,
+      "plain": 32553,
+      "plain_choice": "zstd19",
+      "at3d": 32602,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_analysis\\城市驾驶路线数据_数据质量核查报告.docx",
+      "ext": ".docx",
+      "size": 48528,
+      "plain": 45632,
+      "plain_choice": "zstd19",
+      "at3d": 45681,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_dsh_tmp\\dump_route_xlsx.py",
+      "ext": ".py",
+      "size": 877,
+      "plain": 490,
+      "plain_choice": "zlib",
+      "at3d": 539,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zlib": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_dsh_tmp\\out\\uturn_probe.jsonl",
+      "ext": ".jsonl",
+      "size": 62262,
+      "plain": 7844,
+      "plain_choice": "lzma",
+      "at3d": 7893,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_dsh_tmp\\rep_build.py",
+      "ext": ".py",
+      "size": 68309,
+      "plain": 20888,
+      "plain_choice": "bz2",
+      "at3d": 20937,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "bz2": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_dsh_tmp\\sec_clEval.png",
+      "ext": ".png",
+      "size": 15865,
+      "plain": 14737,
+      "plain_choice": "zstd19",
+      "at3d": 14786,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_dsh_tmp\\sec_fuCat.png",
+      "ext": ".png",
+      "size": 5218,
+      "plain": 4005,
+      "plain_choice": "zstd19",
+      "at3d": 4054,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\__pycache__\\ramp_oracle.cpython-312.pyc",
+      "ext": ".pyc",
+      "size": 5216,
+      "plain": 3220,
+      "plain_choice": "lzma",
+      "at3d": 3269,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\backup_docs\\城市驾驶路线数据说明报告.docx",
+      "ext": ".docx",
+      "size": 1967876,
+      "plain": 1931469,
+      "plain_choice": "zstd19",
+      "at3d": 1931518,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\backup_docs\\城市驾驶路线数据说明报告_改前_20261123.docx",
+      "ext": ".docx",
+      "size": 1938472,
+      "plain": 1936900,
+      "plain_choice": "zstd19",
+      "at3d": 1936949,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\backup_docs\\深度分析_换图前_20261123.docx",
+      "ext": ".docx",
+      "size": 582242,
+      "plain": 578187,
+      "plain_choice": "zstd19",
+      "at3d": 578236,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\backup_xlsx2\\SHSHSH0016.xlsx",
+      "ext": ".xlsx",
+      "size": 17208,
+      "plain": 15777,
+      "plain_choice": "zstd19",
+      "at3d": 15826,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\backup_xlsx\\SCCDGZ0004.xlsx",
+      "ext": ".xlsx",
+      "size": 12005,
+      "plain": 10949,
+      "plain_choice": "zstd19",
+      "at3d": 10998,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\figs_new\\image1.png",
+      "ext": ".png",
+      "size": 44417,
+      "plain": 37795,
+      "plain_choice": "zstd19",
+      "at3d": 37844,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_ramp\\report_stats.json",
+      "ext": ".json",
+      "size": 1693992,
+      "plain": 23978,
+      "plain_choice": "bz2",
+      "at3d": 24027,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "bz2": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_rampfix\\backup_before_fix2\\CQCQGZ0007\\CQCQGZ0007.xlsx",
+      "ext": ".xlsx",
+      "size": 23878,
+      "plain": 21136,
+      "plain_choice": "zstd19",
+      "at3d": 21185,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_rampfix\\backup_before_fix2\\HBWHGZ0019\\HBWHGZ0019.xlsx",
+      "ext": ".xlsx",
+      "size": 17634,
+      "plain": 16091,
+      "plain_choice": "zstd19",
+      "at3d": 16140,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_rampfix\\backup_before_fix2\\SHSHSH0065\\SHSHSH0065.xlsx",
+      "ext": ".xlsx",
+      "size": 12481,
+      "plain": 11503,
+      "plain_choice": "zstd19",
+      "at3d": 11552,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_rampfix\\recap_lane0.log",
+      "ext": ".log",
+      "size": 24297,
+      "plain": 3188,
+      "plain_choice": "lzma",
+      "at3d": 3237,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_rampfix\\recap_lane0\\jobs.json",
+      "ext": ".json",
+      "size": 3671,
+      "plain": 687,
+      "plain_choice": "zstd19",
+      "at3d": 736,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\_rampfix\\sample_results.jsonl",
+      "ext": ".jsonl",
+      "size": 4595,
+      "plain": 1776,
+      "plain_choice": "lzma",
+      "at3d": 1825,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\LICENSE.txt",
+      "ext": ".txt",
+      "size": 36874,
+      "plain": 9564,
+      "plain_choice": "lzma",
+      "at3d": 9613,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\libffi-8.dll",
+      "ext": ".dll",
+      "size": 39696,
+      "plain": 21132,
+      "plain_choice": "lzma",
+      "at3d": 21037,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma_x86": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\python.cat",
+      "ext": ".cat",
+      "size": 643161,
+      "plain": 189383,
+      "plain_choice": "zstd19",
+      "at3d": 189432,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\python.exe",
+      "ext": ".exe",
+      "size": 103192,
+      "plain": 50256,
+      "plain_choice": "lzma",
+      "at3d": 50305,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\python3.dll",
+      "ext": ".dll",
+      "size": 67352,
+      "plain": 19292,
+      "plain_choice": "lzma",
+      "at3d": 19341,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\python311.dll",
+      "ext": ".dll",
+      "size": 5800216,
+      "plain": 1784444,
+      "plain_choice": "lzma",
+      "at3d": 1710217,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma_x86": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\pythonw.exe",
+      "ext": ".exe",
+      "size": 101656,
+      "plain": 48436,
+      "plain_choice": "lzma",
+      "at3d": 48485,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\unicodedata.pyd",
+      "ext": ".pyd",
+      "size": 1140504,
+      "plain": 292256,
+      "plain_choice": "lzma",
+      "at3d": 292305,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\runtime\\python\\winsound.pyd",
+      "ext": ".pyd",
+      "size": 31512,
+      "plain": 15696,
+      "plain_choice": "lzma",
+      "at3d": 15713,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma_x86": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\README.md",
+      "ext": ".md",
+      "size": 4324,
+      "plain": 2280,
+      "plain_choice": "zstd19",
+      "at3d": 2329,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\_build\\gen_js.py",
+      "ext": ".py",
+      "size": 1785,
+      "plain": 800,
+      "plain_choice": "zlib",
+      "at3d": 849,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zlib": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\_build\\q_an2.log",
+      "ext": ".log",
+      "size": 363,
+      "plain": 303,
+      "plain_choice": "zstd19",
+      "at3d": 352,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\_build\\thumbs_out.txt",
+      "ext": ".txt",
+      "size": 772,
+      "plain": 176,
+      "plain_choice": "zstd19",
+      "at3d": 225,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\_screenshots\\n_efficiency.png",
+      "ext": ".png",
+      "size": 212785,
+      "plain": 204737,
+      "plain_choice": "zstd19",
+      "at3d": 204786,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\assets\\style.css",
+      "ext": ".css",
+      "size": 10743,
+      "plain": 2957,
+      "plain_choice": "zstd19",
+      "at3d": 3006,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\assets\\views_a.js",
+      "ext": ".js",
+      "size": 26511,
+      "plain": 7092,
+      "plain_choice": "lzma",
+      "at3d": 7141,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs\\BJBJGZ0009\\BJBJGZ0009-0003-0001.jpg",
+      "ext": ".jpg",
+      "size": 11071,
+      "plain": 10898,
+      "plain_choice": "zstd19",
+      "at3d": 10947,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs\\GDSZXX0012\\GDSZXX0012-0014-0001.jpg",
+      "ext": ".jpg",
+      "size": 17731,
+      "plain": 17566,
+      "plain_choice": "zstd19",
+      "at3d": 17615,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs\\SHSHGZ0007\\SHSHGZ0007-0009-0003.jpg",
+      "ext": ".jpg",
+      "size": 8155,
+      "plain": 7979,
+      "plain_choice": "zstd19",
+      "at3d": 8028,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs\\SHSHSH0045\\SHSHSH0045-0009-0001.jpg",
+      "ext": ".jpg",
+      "size": 8079,
+      "plain": 7904,
+      "plain_choice": "zstd19",
+      "at3d": 7953,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs\\SHSHXX0016\\SHSHXX0016-0023-0004.jpg",
+      "ext": ".jpg",
+      "size": 3531,
+      "plain": 3342,
+      "plain_choice": "zstd19",
+      "at3d": 3391,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs\\SHSHXX0079\\SHSHXX0079-0016-0001.jpg",
+      "ext": ".jpg",
+      "size": 8851,
+      "plain": 8678,
+      "plain_choice": "zstd19",
+      "at3d": 8727,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs_ov\\GDSZXX0005.jpg",
+      "ext": ".jpg",
+      "size": 94946,
+      "plain": 93778,
+      "plain_choice": "zstd19",
+      "at3d": 93827,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs_ov\\HBHDSH0002.jpg",
+      "ext": ".jpg",
+      "size": 51730,
+      "plain": 50943,
+      "plain_choice": "zstd19",
+      "at3d": 50992,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs_ov\\HNZZXX0008.jpg",
+      "ext": ".jpg",
+      "size": 97704,
+      "plain": 95222,
+      "plain_choice": "zstd19",
+      "at3d": 95271,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs_ov\\LNSYSH0007.jpg",
+      "ext": ".jpg",
+      "size": 97934,
+      "plain": 96848,
+      "plain_choice": "zlib",
+      "at3d": 96897,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zlib": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs_ov\\SHSHGZ0010.jpg",
+      "ext": ".jpg",
+      "size": 95744,
+      "plain": 93108,
+      "plain_choice": "zstd19",
+      "at3d": 93157,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\viz\\thumbs_ov\\SHSHGZ0064.jpg",
+      "ext": ".jpg",
+      "size": 73371,
+      "plain": 72719,
+      "plain_choice": "zstd19",
+      "at3d": 72768,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\城市驾驶路线数据_选取采集与解析_完整报告.docx",
+      "ext": ".docx",
+      "size": 1140181,
+      "plain": 1020684,
+      "plain_choice": "lzma",
+      "at3d": 1020733,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "lzma": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\数据可视化界面.bat",
+      "ext": ".bat",
+      "size": 1956,
+      "plain": 740,
+      "plain_choice": "zlib",
+      "at3d": 789,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zlib": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\最终版\\AHHFGZ0003\\.fill_todo.json",
+      "ext": ".json",
+      "size": 133,
+      "plain": 45,
+      "plain_choice": "zlib",
+      "at3d": 94,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zlib": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\最终版\\BJBJGZ0053\\BJBJGZ0053-0005-0005.png",
+      "ext": ".png",
+      "size": 501067,
+      "plain": 501067,
+      "plain_choice": "raw",
+      "at3d": 501116,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "STORE": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\最终版\\CQCQGZ0007\\CQCQGZ0007.xlsx",
+      "ext": ".xlsx",
+      "size": 23737,
+      "plain": 20877,
+      "plain_choice": "zstd19",
+      "at3d": 20926,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "zstd": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\最终版\\ZJHZGZ0003\\ZJHZGZ0003-0001-0002.png",
+      "ext": ".png",
+      "size": 3803452,
+      "plain": 3717643,
+      "plain_choice": "bz2",
+      "at3d": 3717692,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "bz2": 1
+      }
+    },
+    {
+      "path": "H:\\实验室\\线路解析\\小袁最终版\\最终版\\ZJHZGZ0007\\ZJHZGZ0007-0001-0002.png",
+      "ext": ".png",
+      "size": 3803452,
+      "plain": 3717643,
+      "plain_choice": "bz2",
+      "at3d": 3717692,
+      "modes": {
+        "WHOLE": 1
+      },
+      "codecs": {
+        "bz2": 1
+      }
+    }
+  ]
+}

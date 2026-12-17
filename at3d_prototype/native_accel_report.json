@@ -1,0 +1,8 @@
+{
+  "lorenzo3d_inverse_64cubed_int32": {
+    "python_seconds": 0.53705,
+    "numba_warm_seconds": 0.00159,
+    "speedup": 337.7672955974843,
+    "first_call_jit_seconds": 1.35
+  }
+}

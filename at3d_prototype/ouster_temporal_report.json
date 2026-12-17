@@ -1,0 +1,62 @@
+{
+  "all_frames": {
+    "zstd3": {
+      "frames": 147,
+      "codec": "zstd3",
+      "intra_bytes": 12342314,
+      "temporal_xor_bytes": 9878407,
+      "saving_pct": 19.96308795903264
+    },
+    "zstd19": {
+      "frames": 147,
+      "codec": "zstd19",
+      "intra_bytes": 9133864,
+      "temporal_xor_bytes": 9371719,
+      "saving_pct": -2.6041005208748453
+    },
+    "lzma": {
+      "frames": 147,
+      "codec": "lzma",
+      "intra_bytes": 7957668,
+      "temporal_xor_bytes": 7817488,
+      "saving_pct": 1.7615713548240515
+    },
+    "lz4": {
+      "frames": 147,
+      "codec": "lz4",
+      "intra_bytes": 18467021,
+      "temporal_xor_bytes": 14627718,
+      "saving_pct": 20.790050544698033
+    }
+  },
+  "moving_segment_100_146": {
+    "zstd3": {
+      "frames": 47,
+      "codec": "zstd3",
+      "intra_bytes": 3889194,
+      "temporal_xor_bytes": 3282824,
+      "saving_pct": 15.59114819163045
+    },
+    "zstd19": {
+      "frames": 47,
+      "codec": "zstd19",
+      "intra_bytes": 2884905,
+      "temporal_xor_bytes": 3132508,
+      "saving_pct": -8.582708962686812
+    },
+    "lzma": {
+      "frames": 47,
+      "codec": "lzma",
+      "intra_bytes": 2512008,
+      "temporal_xor_bytes": 2572364,
+      "saving_pct": -2.4026993544606547
+    },
+    "lz4": {
+      "frames": 47,
+      "codec": "lz4",
+      "intra_bytes": 5818750,
+      "temporal_xor_bytes": 4815555,
+      "saving_pct": 17.240730397422126
+    }
+  }
+}

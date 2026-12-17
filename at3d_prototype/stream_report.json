@@ -1,0 +1,12 @@
+{
+  "input_bytes": 671088640,
+  "compressed_bytes": 102449,
+  "output_bytes": 671088640,
+  "compress_seconds": 1.2908669999997073,
+  "decompress_seconds": 0.9968852999991213,
+  "compress_peak_rss_mb": 31.25390625,
+  "decompress_peak_rss_mb": 29.3671875,
+  "sha256_match": true,
+  "whole_file_threshold_mb": 512,
+  "note": "640 MiB input is above the 512 MiB whole-file threshold, so the blockwise streaming path is used"
+}

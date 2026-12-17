@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "frames": 10,
+    "totals": {
+      "raw_bytes": 13107200,
+      "aos_best": 3723252,
+      "soa_best": 3636604,
+      "soa_xor_best": 4187284,
+      "per_field_best": 3652516
+    },
+    "per_field_vs_aos_pct": 1.8998445445003453,
+    "per_field_vs_soa_pct": -0.4375510778737525
+  },
+  "rows": [
+    {
+      "index": 0,
+      "raw_bytes": 1310720,
+      "aos_best": 358328,
+      "soa_best": 351876,
+      "soa_xor_best": 404052,
+      "per_field_best": 353442
+    },
+    {
+      "index": 1,
+      "raw_bytes": 1310720,
+      "aos_best": 391112,
+      "soa_best": 385684,
+      "soa_xor_best": 444684,
+      "per_field_best": 387218
+    },
+    {
+      "index": 2,
+      "raw_bytes": 1310720,
+      "aos_best": 373864,
+      "soa_best": 362188,
+      "soa_xor_best": 418140,
+      "per_field_best": 363834
+    },
+    {
+      "index": 3,
+      "raw_bytes": 1310720,
+      "aos_best": 339804,
+      "soa_best": 329396,
+      "soa_xor_best": 380448,
+      "per_field_best": 331538
+    },
+    {
+      "index": 4,
+      "raw_bytes": 1310720,
+      "aos_best": 385192,
+      "soa_best": 381316,
+      "soa_xor_best": 440268,
+      "per_field_best": 382310
+    },
+    {
+      "index": 5,
+      "raw_bytes": 1310720,
+      "aos_best": 373864,
+      "soa_best": 362188,
+      "soa_xor_best": 418140,
+      "per_field_best": 363834
+    },
+    {
+      "index": 6,
+      "raw_bytes": 1310720,
+      "aos_best": 385340,
+      "soa_best": 373056,
+      "soa_xor_best": 431056,
+      "per_field_best": 374646
+    },
+    {
+      "index": 7,
+      "raw_bytes": 1310720,
+      "aos_best": 378104,
+      "soa_best": 370212,
+      "soa_xor_best": 426572,
+      "per_field_best": 371498
+    },
+    {
+      "index": 8,
+      "raw_bytes": 1310720,
+      "aos_best": 364656,
+      "soa_best": 355932,
+      "soa_xor_best": 407860,
+      "per_field_best": 357694
+    },
+    {
+      "index": 9,
+      "raw_bytes": 1310720,
+      "aos_best": 372988,
+      "soa_best": 364756,
+      "soa_xor_best": 416064,
+      "per_field_best": 366502
+    }
+  ]
+}

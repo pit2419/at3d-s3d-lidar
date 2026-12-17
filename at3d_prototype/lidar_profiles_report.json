@@ -1,0 +1,35 @@
+{
+  "fast": {
+    "frames": 52,
+    "raw_bytes": 102250400,
+    "packed_bytes": 86191883,
+    "ratio": 1.1863112446446957,
+    "encode_seconds": 0.7296198999938497,
+    "decode_seconds": 0.39606409999942116,
+    "encode_mb_s": 133.64983647387854,
+    "decode_mb_s": 246.2065618227154,
+    "all_lossless": true
+  },
+  "balanced": {
+    "frames": 52,
+    "raw_bytes": 102250400,
+    "packed_bytes": 62867182,
+    "ratio": 1.6264511426645463,
+    "encode_seconds": 1.4480718999984674,
+    "decode_seconds": 0.5512054999981046,
+    "encode_mb_s": 67.34028905772485,
+    "decode_mb_s": 176.90966494819253,
+    "all_lossless": true
+  },
+  "archive": {
+    "frames": 52,
+    "raw_bytes": 102250400,
+    "packed_bytes": 55018828,
+    "ratio": 1.858461979597239,
+    "encode_seconds": 50.26662089999991,
+    "decode_seconds": 3.9269453000033536,
+    "encode_mb_s": 1.9399271042360002,
+    "decode_mb_s": 24.8319171449071,
+    "all_lossless": true
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.part
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+tools/
+real_3d_data/*
+!real_3d_data/README.md

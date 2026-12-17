@@ -1,0 +1,22 @@
+{
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "system": "Windows",
+  "python": "3.12.8",
+  "byteorder": "little",
+  "cpu_count": 8,
+  "dependencies": {
+    "numpy": true,
+    "zstandard": true,
+    "lz4": true,
+    "blosc2": true,
+    "h5py": true,
+    "zarr": true,
+    "numcodecs": true,
+    "numba": true,
+    "blake3": true,
+    "psutil": true
+  },
+  "seven_zip_available": true,
+  "hdf5_native_filter_available": true
+}

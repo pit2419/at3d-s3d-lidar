@@ -1,0 +1,32 @@
+{
+  "files": 62,
+  "full_file_dedup": {
+    "files": 62,
+    "raw_bytes": 25163944,
+    "unique_bytes": 21360492,
+    "duplicate_files": 1,
+    "duplicate_bytes": 3803452,
+    "saved_bytes": 3803452
+  },
+  "cdc": {
+    "files": 62,
+    "raw_bytes": 25163944,
+    "total_chunks": 2128,
+    "unique_chunks": 1685,
+    "duplicate_chunks": 443,
+    "duplicate_bytes": 4244769,
+    "unique_bytes": 20919175,
+    "saved_bytes": 4244769,
+    "hash_mismatch": 0,
+    "reconstruction_ok": true
+  },
+  "shared_dictionary": {
+    "available": true,
+    "dict_size": 65536,
+    "chunks": 1685,
+    "plain_zstd_bytes": 14432447,
+    "with_dict_bytes": 14414129,
+    "with_dict_payload_bytes": 14348593
+  },
+  "sevenzip_solid_bytes": 12092641
+}

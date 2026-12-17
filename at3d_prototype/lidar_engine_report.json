@@ -1,0 +1,1465 @@
+{
+  "summary": {
+    "frames": 52,
+    "raw_bytes": 102250400,
+    "packed_bytes": 55018828
+  },
+  "rows": [
+    {
+      "file": "kitti_odometry_00_000000.bin",
+      "raw": 1994688,
+      "packed": 1047153,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 339532
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 331204
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 297864
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78516
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_001135.bin",
+      "raw": 1983984,
+      "packed": 1072549,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 340668
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 338192
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 312688
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 80964
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_002270.bin",
+      "raw": 1980288,
+      "packed": 1053597,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 335892
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 333108
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 309288
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 75272
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_003405.bin",
+      "raw": 1967296,
+      "packed": 1061693,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 337752
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 330712
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 315260
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 77932
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_004540.bin",
+      "raw": 1934064,
+      "packed": 1008977,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 325824
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 316108
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 296480
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 70528
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_01_000000.bin",
+      "raw": 1965264,
+      "packed": 1052989,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 333656
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 338560
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 307056
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 73680
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_01_000275.bin",
+      "raw": 1448416,
+      "packed": 754645,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 247024
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 239332
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 219284
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 48968
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_01_000550.bin",
+      "raw": 1580064,
+      "packed": 823797,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 266800
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 261284
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 239828
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 55848
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_000000.bin",
+      "raw": 1994384,
+      "packed": 1072653,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 345252
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 338328
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 311616
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 77420
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_001165.bin",
+      "raw": 2033424,
+      "packed": 1087521,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348324
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 340252
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 314304
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 84604
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_002330.bin",
+      "raw": 2031344,
+      "packed": 1113549,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 355976
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 353496
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 318496
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 85544
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_003495.bin",
+      "raw": 2053264,
+      "packed": 1115305,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 352520
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 355688
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 319784
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 87276
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_004660.bin",
+      "raw": 2020928,
+      "packed": 1058477,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 343120
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 329416
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 311636
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 74268
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000200.bin",
+      "raw": 1991120,
+      "packed": 1092521,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 345576
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 343748
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 321880
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 81280
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000400.bin",
+      "raw": 1972016,
+      "packed": 1080569,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 341188
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 339564
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 320856
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78924
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000600.bin",
+      "raw": 1989072,
+      "packed": 1101469,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348848
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 349848
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 320052
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 82684
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000800.bin",
+      "raw": 1972560,
+      "packed": 1070105,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 340828
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 342728
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 307688
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78824
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000000.bin",
+      "raw": 1987696,
+      "packed": 1032629,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 336432
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 325316
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 295116
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 75728
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000068.bin",
+      "raw": 2019312,
+      "packed": 1088369,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 354524
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 334888
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 313668
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 85252
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000135.bin",
+      "raw": 2005296,
+      "packed": 1087917,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 347524
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 337524
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 319792
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 83040
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000202.bin",
+      "raw": 2012224,
+      "packed": 1114985,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 353072
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348352
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 326472
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 87052
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000270.bin",
+      "raw": 1962816,
+      "packed": 1081393,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 345064
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 337408
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 315456
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 83428
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_000000.bin",
+      "raw": 2031296,
+      "packed": 1070933,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 344440
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 337664
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 307720
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 81072
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_000690.bin",
+      "raw": 2018608,
+      "packed": 1071785,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 347036
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 331404
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 311040
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 82268
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_001380.bin",
+      "raw": 1888464,
+      "packed": 1038405,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 330088
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 322500
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 308716
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 77064
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_002070.bin",
+      "raw": 2008608,
+      "packed": 1092869,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 347524
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348576
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 313928
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 82804
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_002760.bin",
+      "raw": 1943856,
+      "packed": 1035913,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 333644
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 325348
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 298800
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78084
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000000.bin",
+      "raw": 1968320,
+      "packed": 1049805,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 339028
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 329308
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 303208
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78224
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000275.bin",
+      "raw": 1961360,
+      "packed": 1052985,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 339100
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 331720
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 303384
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78744
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000550.bin",
+      "raw": 1913008,
+      "packed": 1043569,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 332316
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 325588
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 307120
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78508
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000825.bin",
+      "raw": 1983344,
+      "packed": 1062497,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 342492
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 331032
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 308400
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 80536
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_001100.bin",
+      "raw": 1954224,
+      "packed": 1031137,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 333800
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 327540
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 294060
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 75700
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000000.bin",
+      "raw": 1962016,
+      "packed": 1020317,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 334552
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 325516
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 285320
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 74892
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000275.bin",
+      "raw": 2011808,
+      "packed": 1069129,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 344196
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 336868
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 306536
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 81492
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000550.bin",
+      "raw": 2021488,
+      "packed": 1099117,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348992
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 352140
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 316876
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 81072
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000825.bin",
+      "raw": 1890752,
+      "packed": 973645,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 319976
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 303016
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 279920
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 70696
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_001100.bin",
+      "raw": 1855712,
+      "packed": 961977,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 311188
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 303180
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 273476
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 74096
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_000000.bin",
+      "raw": 1974224,
+      "packed": 1075309,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 340040
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 335020
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 318700
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 81512
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_001018.bin",
+      "raw": 2027824,
+      "packed": 1105925,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 349224
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 352728
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 322372
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 81564
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_002035.bin",
+      "raw": 1992544,
+      "packed": 1110641,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 352228
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 345832
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 327212
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 85332
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_003052.bin",
+      "raw": 1991344,
+      "packed": 1093149,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 344840
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 344180
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 318696
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 85396
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_004070.bin",
+      "raw": 1957536,
+      "packed": 1017001,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 329928
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 323652
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 286736
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 76648
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_000000.bin",
+      "raw": 2031952,
+      "packed": 1118397,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 350992
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 361256
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 323628
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 82484
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_000398.bin",
+      "raw": 2003952,
+      "packed": 1101849,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 346824
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348856
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 322808
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 83324
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_000795.bin",
+      "raw": 1965392,
+      "packed": 1047593,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 337812
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 327952
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 301516
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 80276
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_001192.bin",
+      "raw": 1894912,
+      "packed": 1000765,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 325104
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 312100
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 294432
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 69092
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_001590.bin",
+      "raw": 2020960,
+      "packed": 1108517,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 349912
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 351564
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 324520
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 82484
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000000.bin",
+      "raw": 1938944,
+      "packed": 1065893,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 339228
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 337312
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 311756
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 77560
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000300.bin",
+      "raw": 1993328,
+      "packed": 1113685,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 350956
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 348108
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 331068
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 83516
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000600.bin",
+      "raw": 2047840,
+      "packed": 1096357,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 352380
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 344296
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 321496
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 78148
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000900.bin",
+      "raw": 2052944,
+      "packed": 1123129,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 356244
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 354528
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 329728
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 82592
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_001200.bin",
+      "raw": 2044320,
+      "packed": 1093673,
+      "ok": true,
+      "fields": [
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 350812
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 341912
+        },
+        {
+          "transform": "FLOAT_XOR_DELTA",
+          "codec": "lzma",
+          "bytes": 314132
+        },
+        {
+          "transform": "PLAIN",
+          "codec": "lzma",
+          "bytes": 86780
+        }
+      ]
+    }
+  ]
+}

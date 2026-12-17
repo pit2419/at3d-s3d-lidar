@@ -1,0 +1,272 @@
+{
+  "summary": {
+    "frames": 52,
+    "raw_bytes": 102250400,
+    "gpcc_lossy_reference_bytes": 29833268,
+    "ratio": 3.4273952153012535,
+    "seconds": 23.87850790000084,
+    "configuration": "inputScale=1000 (1 mm), uint16 reflectance, qp=0; lossy vs original float32"
+  },
+  "frames": [
+    {
+      "file": "kitti_odometry_00_000000.bin",
+      "raw_bytes": 1994688,
+      "gpcc_bytes": 579787
+    },
+    {
+      "file": "kitti_odometry_00_001135.bin",
+      "raw_bytes": 1983984,
+      "gpcc_bytes": 583578
+    },
+    {
+      "file": "kitti_odometry_00_002270.bin",
+      "raw_bytes": 1980288,
+      "gpcc_bytes": 576261
+    },
+    {
+      "file": "kitti_odometry_00_003405.bin",
+      "raw_bytes": 1967296,
+      "gpcc_bytes": 566444
+    },
+    {
+      "file": "kitti_odometry_00_004540.bin",
+      "raw_bytes": 1934064,
+      "gpcc_bytes": 544317
+    },
+    {
+      "file": "kitti_odometry_01_000000.bin",
+      "raw_bytes": 1965264,
+      "gpcc_bytes": 580993
+    },
+    {
+      "file": "kitti_odometry_01_000275.bin",
+      "raw_bytes": 1448416,
+      "gpcc_bytes": 406757
+    },
+    {
+      "file": "kitti_odometry_01_000550.bin",
+      "raw_bytes": 1580064,
+      "gpcc_bytes": 453151
+    },
+    {
+      "file": "kitti_odometry_02_000000.bin",
+      "raw_bytes": 1994384,
+      "gpcc_bytes": 591996
+    },
+    {
+      "file": "kitti_odometry_02_001165.bin",
+      "raw_bytes": 2033424,
+      "gpcc_bytes": 595325
+    },
+    {
+      "file": "kitti_odometry_02_002330.bin",
+      "raw_bytes": 2031344,
+      "gpcc_bytes": 598978
+    },
+    {
+      "file": "kitti_odometry_02_003495.bin",
+      "raw_bytes": 2053264,
+      "gpcc_bytes": 593415
+    },
+    {
+      "file": "kitti_odometry_02_004660.bin",
+      "raw_bytes": 2020928,
+      "gpcc_bytes": 549141
+    },
+    {
+      "file": "kitti_odometry_03_000200.bin",
+      "raw_bytes": 1991120,
+      "gpcc_bytes": 585421
+    },
+    {
+      "file": "kitti_odometry_03_000400.bin",
+      "raw_bytes": 1972016,
+      "gpcc_bytes": 578834
+    },
+    {
+      "file": "kitti_odometry_03_000600.bin",
+      "raw_bytes": 1989072,
+      "gpcc_bytes": 592887
+    },
+    {
+      "file": "kitti_odometry_03_000800.bin",
+      "raw_bytes": 1972560,
+      "gpcc_bytes": 585175
+    },
+    {
+      "file": "kitti_odometry_04_000000.bin",
+      "raw_bytes": 1987696,
+      "gpcc_bytes": 580306
+    },
+    {
+      "file": "kitti_odometry_04_000068.bin",
+      "raw_bytes": 2019312,
+      "gpcc_bytes": 599096
+    },
+    {
+      "file": "kitti_odometry_04_000135.bin",
+      "raw_bytes": 2005296,
+      "gpcc_bytes": 586458
+    },
+    {
+      "file": "kitti_odometry_04_000202.bin",
+      "raw_bytes": 2012224,
+      "gpcc_bytes": 612727
+    },
+    {
+      "file": "kitti_odometry_04_000270.bin",
+      "raw_bytes": 1962816,
+      "gpcc_bytes": 591527
+    },
+    {
+      "file": "kitti_odometry_05_000000.bin",
+      "raw_bytes": 2031296,
+      "gpcc_bytes": 595000
+    },
+    {
+      "file": "kitti_odometry_05_000690.bin",
+      "raw_bytes": 2018608,
+      "gpcc_bytes": 582556
+    },
+    {
+      "file": "kitti_odometry_05_001380.bin",
+      "raw_bytes": 1888464,
+      "gpcc_bytes": 543450
+    },
+    {
+      "file": "kitti_odometry_05_002070.bin",
+      "raw_bytes": 2008608,
+      "gpcc_bytes": 592664
+    },
+    {
+      "file": "kitti_odometry_05_002760.bin",
+      "raw_bytes": 1943856,
+      "gpcc_bytes": 561366
+    },
+    {
+      "file": "kitti_odometry_06_000000.bin",
+      "raw_bytes": 1968320,
+      "gpcc_bytes": 583029
+    },
+    {
+      "file": "kitti_odometry_06_000275.bin",
+      "raw_bytes": 1961360,
+      "gpcc_bytes": 572086
+    },
+    {
+      "file": "kitti_odometry_06_000550.bin",
+      "raw_bytes": 1913008,
+      "gpcc_bytes": 566883
+    },
+    {
+      "file": "kitti_odometry_06_000825.bin",
+      "raw_bytes": 1983344,
+      "gpcc_bytes": 592245
+    },
+    {
+      "file": "kitti_odometry_06_001100.bin",
+      "raw_bytes": 1954224,
+      "gpcc_bytes": 574889
+    },
+    {
+      "file": "kitti_odometry_07_000000.bin",
+      "raw_bytes": 1962016,
+      "gpcc_bytes": 555363
+    },
+    {
+      "file": "kitti_odometry_07_000275.bin",
+      "raw_bytes": 2011808,
+      "gpcc_bytes": 570488
+    },
+    {
+      "file": "kitti_odometry_07_000550.bin",
+      "raw_bytes": 2021488,
+      "gpcc_bytes": 587519
+    },
+    {
+      "file": "kitti_odometry_07_000825.bin",
+      "raw_bytes": 1890752,
+      "gpcc_bytes": 521523
+    },
+    {
+      "file": "kitti_odometry_07_001100.bin",
+      "raw_bytes": 1855712,
+      "gpcc_bytes": 535983
+    },
+    {
+      "file": "kitti_odometry_08_000000.bin",
+      "raw_bytes": 1974224,
+      "gpcc_bytes": 592733
+    },
+    {
+      "file": "kitti_odometry_08_001018.bin",
+      "raw_bytes": 2027824,
+      "gpcc_bytes": 612523
+    },
+    {
+      "file": "kitti_odometry_08_002035.bin",
+      "raw_bytes": 1992544,
+      "gpcc_bytes": 581822
+    },
+    {
+      "file": "kitti_odometry_08_003052.bin",
+      "raw_bytes": 1991344,
+      "gpcc_bytes": 596744
+    },
+    {
+      "file": "kitti_odometry_08_004070.bin",
+      "raw_bytes": 1957536,
+      "gpcc_bytes": 566174
+    },
+    {
+      "file": "kitti_odometry_09_000000.bin",
+      "raw_bytes": 2031952,
+      "gpcc_bytes": 605113
+    },
+    {
+      "file": "kitti_odometry_09_000398.bin",
+      "raw_bytes": 2003952,
+      "gpcc_bytes": 593477
+    },
+    {
+      "file": "kitti_odometry_09_000795.bin",
+      "raw_bytes": 1965392,
+      "gpcc_bytes": 567110
+    },
+    {
+      "file": "kitti_odometry_09_001192.bin",
+      "raw_bytes": 1894912,
+      "gpcc_bytes": 528567
+    },
+    {
+      "file": "kitti_odometry_09_001590.bin",
+      "raw_bytes": 2020960,
+      "gpcc_bytes": 601083
+    },
+    {
+      "file": "kitti_odometry_10_000000.bin",
+      "raw_bytes": 1938944,
+      "gpcc_bytes": 593063
+    },
+    {
+      "file": "kitti_odometry_10_000300.bin",
+      "raw_bytes": 1993328,
+      "gpcc_bytes": 579059
+    },
+    {
+      "file": "kitti_odometry_10_000600.bin",
+      "raw_bytes": 2047840,
+      "gpcc_bytes": 575676
+    },
+    {
+      "file": "kitti_odometry_10_000900.bin",
+      "raw_bytes": 2052944,
+      "gpcc_bytes": 585045
+    },
+    {
+      "file": "kitti_odometry_10_001200.bin",
+      "raw_bytes": 2044320,
+      "gpcc_bytes": 587461
+    }
+  ]
+}

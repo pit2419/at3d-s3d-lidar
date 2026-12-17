@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "frames": 6,
+    "independent_total": 6249256,
+    "temporal_all_total": 7003140,
+    "temporal_geometry_total": 6688956,
+    "temporal_all_vs_independent_pct": 12.063580048568982,
+    "temporal_geometry_vs_independent_pct": 7.036037569912322
+  },
+  "rows": [
+    {
+      "frame": 1,
+      "independent": 1045288,
+      "points": 124605,
+      "mean_nearest_distance": 0.18632530344607912,
+      "index_bytes": 59044,
+      "residual_field_bytes": [
+        342748,
+        338720,
+        320452,
+        141820
+      ],
+      "temporal_all_fields": 1202784,
+      "temporal_geometry_only": 1139552
+    },
+    {
+      "frame": 2,
+      "independent": 1043140,
+      "points": 124478,
+      "mean_nearest_distance": 0.17205179086111583,
+      "index_bytes": 57796,
+      "residual_field_bytes": [
+        338252,
+        332528,
+        322860,
+        141540
+      ],
+      "temporal_all_fields": 1192976,
+      "temporal_geometry_only": 1129792
+    },
+    {
+      "frame": 3,
+      "independent": 1039960,
+      "points": 124167,
+      "mean_nearest_distance": 0.17480492662505165,
+      "index_bytes": 58108,
+      "residual_field_bytes": [
+        338128,
+        332072,
+        322032,
+        140728
+      ],
+      "temporal_all_fields": 1191068,
+      "temporal_geometry_only": 1128084
+    },
+    {
+      "frame": 4,
+      "independent": 1037332,
+      "points": 123969,
+      "mean_nearest_distance": 0.1700795774642566,
+      "index_bytes": 57540,
+      "residual_field_bytes": [
+        336372,
+        330320,
+        320964,
+        140356
+      ],
+      "temporal_all_fields": 1185552,
+      "temporal_geometry_only": 1123252
+    },
+    {
+      "frame": 5,
+      "independent": 1036420,
+      "points": 123924,
+      "mean_nearest_distance": 0.1626392200331016,
+      "index_bytes": 57144,
+      "residual_field_bytes": [
+        336144,
+        329832,
+        320448,
+        140076
+      ],
+      "temporal_all_fields": 1183644,
+      "temporal_geometry_only": 1121160
+    }
+  ]
+}

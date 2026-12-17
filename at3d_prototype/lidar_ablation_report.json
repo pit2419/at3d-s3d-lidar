@@ -1,0 +1,2889 @@
+{
+  "summary": {
+    "frames": 52,
+    "elapsed_seconds": 270.8737600000004,
+    "totals": {
+      "aos_best": 62356782,
+      "aos_zstd3": 75085202,
+      "aos_zstd19": 73627976,
+      "aos_lz4": 89731971,
+      "aos_lzma": 62372140,
+      "aos_7z": 62459220,
+      "soa_best": 57045044,
+      "soa_zstd3": 74554767,
+      "soa_zstd19": 72221938,
+      "soa_lz4": 86950827,
+      "soa_lzma": 57090776,
+      "soa_7z": 57056523,
+      "soa_xor_best": 56860324,
+      "soa_xor_zstd3": 66244026,
+      "soa_xor_zstd19": 64463020,
+      "soa_xor_lz4": 91612162,
+      "soa_xor_lzma": 56860324,
+      "per_field_best": 55017320,
+      "raw_bytes": 102250400
+    }
+  },
+  "frames": [
+    {
+      "file": "kitti_odometry_00_000000.bin",
+      "points": 124668,
+      "raw_bytes": 1994688,
+      "aos": {
+        "raw": 1994688,
+        "zstd3": 1461604,
+        "zstd19": 1431323,
+        "lz4": 1747492,
+        "lzma": 1204168,
+        "7z": 1205668
+      },
+      "soa": {
+        "raw": 1994688,
+        "zstd3": 1454498,
+        "zstd19": 1402742,
+        "lz4": 1695107,
+        "lzma": 1093964,
+        "7z": 1094916
+      },
+      "soa_xor": {
+        "raw": 1994688,
+        "zstd3": 1268512,
+        "zstd19": 1233397,
+        "lz4": 1773310,
+        "lzma": 1082312
+      },
+      "per_field": [
+        {
+          "plain_best": 356304,
+          "xor_best": 339532,
+          "best": 339532,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 348572,
+          "xor_best": 331204,
+          "best": 331204,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 312384,
+          "xor_best": 297864,
+          "best": 297864,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78516,
+          "xor_best": 116892,
+          "best": 78516,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1047124
+    },
+    {
+      "file": "kitti_odometry_00_001135.bin",
+      "points": 123999,
+      "raw_bytes": 1983984,
+      "aos": {
+        "raw": 1983984,
+        "zstd3": 1456732,
+        "zstd19": 1422267,
+        "lz4": 1739026,
+        "lzma": 1213016,
+        "7z": 1220026
+      },
+      "soa": {
+        "raw": 1983984,
+        "zstd3": 1444610,
+        "zstd19": 1415092,
+        "lz4": 1688131,
+        "lzma": 1112248,
+        "7z": 1113353
+      },
+      "soa_xor": {
+        "raw": 1983984,
+        "zstd3": 1288037,
+        "zstd19": 1251591,
+        "lz4": 1792255,
+        "lzma": 1108124
+      },
+      "per_field": [
+        {
+          "plain_best": 355740,
+          "xor_best": 340668,
+          "best": 340668,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 355584,
+          "xor_best": 338192,
+          "best": 338192,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 324732,
+          "xor_best": 312688,
+          "best": 312688,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 80964,
+          "xor_best": 121216,
+          "best": 80964,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1072520
+    },
+    {
+      "file": "kitti_odometry_00_002270.bin",
+      "points": 123768,
+      "raw_bytes": 1980288,
+      "aos": {
+        "raw": 1980288,
+        "zstd3": 1444635,
+        "zstd19": 1410648,
+        "lz4": 1732558,
+        "lzma": 1194376,
+        "7z": 1200243
+      },
+      "soa": {
+        "raw": 1980288,
+        "zstd3": 1440271,
+        "zstd19": 1405884,
+        "lz4": 1677470,
+        "lzma": 1096812,
+        "7z": 1096405
+      },
+      "soa_xor": {
+        "raw": 1980288,
+        "zstd3": 1265642,
+        "zstd19": 1229277,
+        "lz4": 1759706,
+        "lzma": 1085448
+      },
+      "per_field": [
+        {
+          "plain_best": 351540,
+          "xor_best": 335892,
+          "best": 335892,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 351016,
+          "xor_best": 333108,
+          "best": 333108,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 321348,
+          "xor_best": 309288,
+          "best": 309288,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 75272,
+          "xor_best": 111304,
+          "best": 75272,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1053568
+    },
+    {
+      "file": "kitti_odometry_00_003405.bin",
+      "points": 122956,
+      "raw_bytes": 1967296,
+      "aos": {
+        "raw": 1967296,
+        "zstd3": 1440510,
+        "zstd19": 1414126,
+        "lz4": 1729982,
+        "lzma": 1198824,
+        "7z": 1198039
+      },
+      "soa": {
+        "raw": 1967296,
+        "zstd3": 1429250,
+        "zstd19": 1395921,
+        "lz4": 1669192,
+        "lzma": 1098376,
+        "7z": 1097411
+      },
+      "soa_xor": {
+        "raw": 1967296,
+        "zstd3": 1275531,
+        "zstd19": 1244453,
+        "lz4": 1766964,
+        "lzma": 1096568
+      },
+      "per_field": [
+        {
+          "plain_best": 353964,
+          "xor_best": 337752,
+          "best": 337752,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 341636,
+          "xor_best": 330712,
+          "best": 330712,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 327392,
+          "xor_best": 315260,
+          "best": 315260,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 77932,
+          "xor_best": 116264,
+          "best": 77932,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1061664
+    },
+    {
+      "file": "kitti_odometry_00_004540.bin",
+      "points": 120879,
+      "raw_bytes": 1934064,
+      "aos": {
+        "raw": 1934064,
+        "zstd3": 1411475,
+        "zstd19": 1387508,
+        "lz4": 1696328,
+        "lzma": 1159316,
+        "7z": 1160977
+      },
+      "soa": {
+        "raw": 1934064,
+        "zstd3": 1406060,
+        "zstd19": 1361447,
+        "lz4": 1634519,
+        "lzma": 1056104,
+        "7z": 1056341
+      },
+      "soa_xor": {
+        "raw": 1934064,
+        "zstd3": 1216544,
+        "zstd19": 1184367,
+        "lz4": 1696105,
+        "lzma": 1037992
+      },
+      "per_field": [
+        {
+          "plain_best": 344456,
+          "xor_best": 325824,
+          "best": 325824,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 332144,
+          "xor_best": 316108,
+          "best": 316108,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 310912,
+          "xor_best": 296480,
+          "best": 296480,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 70528,
+          "xor_best": 102924,
+          "best": 70528,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1008948
+    },
+    {
+      "file": "kitti_odometry_01_000000.bin",
+      "points": 122829,
+      "raw_bytes": 1965264,
+      "aos": {
+        "raw": 1965264,
+        "zstd3": 1433420,
+        "zstd19": 1402250,
+        "lz4": 1712687,
+        "lzma": 1186204,
+        "7z": 1186679
+      },
+      "soa": {
+        "raw": 1965264,
+        "zstd3": 1429776,
+        "zstd19": 1392478,
+        "lz4": 1655722,
+        "lzma": 1091840,
+        "7z": 1089896
+      },
+      "soa_xor": {
+        "raw": 1965264,
+        "zstd3": 1255724,
+        "zstd19": 1237969,
+        "lz4": 1740678,
+        "lzma": 1084172
+      },
+      "per_field": [
+        {
+          "plain_best": 345432,
+          "xor_best": 333656,
+          "best": 333656,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 356448,
+          "xor_best": 338560,
+          "best": 338560,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 316808,
+          "xor_best": 307056,
+          "best": 307056,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 73680,
+          "xor_best": 108492,
+          "best": 73680,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1052960
+    },
+    {
+      "file": "kitti_odometry_01_000275.bin",
+      "points": 90526,
+      "raw_bytes": 1448416,
+      "aos": {
+        "raw": 1448416,
+        "zstd3": 1041396,
+        "zstd19": 1015476,
+        "lz4": 1247274,
+        "lzma": 859224,
+        "7z": 859207
+      },
+      "soa": {
+        "raw": 1448416,
+        "zstd3": 1040126,
+        "zstd19": 1000261,
+        "lz4": 1212226,
+        "lzma": 787220,
+        "7z": 787020
+      },
+      "soa_xor": {
+        "raw": 1448416,
+        "zstd3": 904684,
+        "zstd19": 886064,
+        "lz4": 1247088,
+        "lzma": 775332
+      },
+      "per_field": [
+        {
+          "plain_best": 257708,
+          "xor_best": 247024,
+          "best": 247024,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 252056,
+          "xor_best": 239332,
+          "best": 239332,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 229868,
+          "xor_best": 219284,
+          "best": 219284,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 48968,
+          "xor_best": 71384,
+          "best": 48968,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 754616
+    },
+    {
+      "file": "kitti_odometry_01_000550.bin",
+      "points": 98754,
+      "raw_bytes": 1580064,
+      "aos": {
+        "raw": 1580064,
+        "zstd3": 1136694,
+        "zstd19": 1107894,
+        "lz4": 1362883,
+        "lzma": 934360,
+        "7z": 934562
+      },
+      "soa": {
+        "raw": 1580064,
+        "zstd3": 1141220,
+        "zstd19": 1104753,
+        "lz4": 1328594,
+        "lzma": 855972,
+        "7z": 857222
+      },
+      "soa_xor": {
+        "raw": 1580064,
+        "zstd3": 990079,
+        "zstd19": 963141,
+        "lz4": 1379145,
+        "lzma": 846076
+      },
+      "per_field": [
+        {
+          "plain_best": 278204,
+          "xor_best": 266800,
+          "best": 266800,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 276552,
+          "xor_best": 261284,
+          "best": 261284,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 247892,
+          "xor_best": 239828,
+          "best": 239828,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 55848,
+          "xor_best": 80940,
+          "best": 55848,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 823768
+    },
+    {
+      "file": "kitti_odometry_02_000000.bin",
+      "points": 124649,
+      "raw_bytes": 1994384,
+      "aos": {
+        "raw": 1994384,
+        "zstd3": 1447186,
+        "zstd19": 1412774,
+        "lz4": 1730852,
+        "lzma": 1200212,
+        "7z": 1206889
+      },
+      "soa": {
+        "raw": 1994384,
+        "zstd3": 1443009,
+        "zstd19": 1403673,
+        "lz4": 1692699,
+        "lzma": 1107788,
+        "7z": 1107830
+      },
+      "soa_xor": {
+        "raw": 1994384,
+        "zstd3": 1290904,
+        "zstd19": 1257332,
+        "lz4": 1780709,
+        "lzma": 1107764
+      },
+      "per_field": [
+        {
+          "plain_best": 359236,
+          "xor_best": 345252,
+          "best": 345252,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 354672,
+          "xor_best": 338328,
+          "best": 338328,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 318400,
+          "xor_best": 311616,
+          "best": 311616,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 77420,
+          "xor_best": 116000,
+          "best": 77420,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1072624
+    },
+    {
+      "file": "kitti_odometry_02_001165.bin",
+      "points": 127089,
+      "raw_bytes": 2033424,
+      "aos": {
+        "raw": 2033424,
+        "zstd3": 1494430,
+        "zstd19": 1462540,
+        "lz4": 1783443,
+        "lzma": 1234844,
+        "7z": 1240465
+      },
+      "soa": {
+        "raw": 2033424,
+        "zstd3": 1484673,
+        "zstd19": 1444722,
+        "lz4": 1738357,
+        "lzma": 1130880,
+        "7z": 1132941
+      },
+      "soa_xor": {
+        "raw": 2033424,
+        "zstd3": 1317367,
+        "zstd19": 1279557,
+        "lz4": 1839775,
+        "lzma": 1126756
+      },
+      "per_field": [
+        {
+          "plain_best": 364964,
+          "xor_best": 348324,
+          "best": 348324,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 356868,
+          "xor_best": 340252,
+          "best": 340252,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 326192,
+          "xor_best": 314304,
+          "best": 314304,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 84604,
+          "xor_best": 127096,
+          "best": 84604,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1087492
+    },
+    {
+      "file": "kitti_odometry_02_002330.bin",
+      "points": 126959,
+      "raw_bytes": 2031344,
+      "aos": {
+        "raw": 2031344,
+        "zstd3": 1497417,
+        "zstd19": 1472840,
+        "lz4": 1783764,
+        "lzma": 1241076,
+        "7z": 1247644
+      },
+      "soa": {
+        "raw": 2031344,
+        "zstd3": 1481393,
+        "zstd19": 1427760,
+        "lz4": 1736852,
+        "lzma": 1145984,
+        "7z": 1145637
+      },
+      "soa_xor": {
+        "raw": 2031344,
+        "zstd3": 1336339,
+        "zstd19": 1297607,
+        "lz4": 1834028,
+        "lzma": 1149336
+      },
+      "per_field": [
+        {
+          "plain_best": 370516,
+          "xor_best": 355976,
+          "best": 355976,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 363276,
+          "xor_best": 353496,
+          "best": 353496,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 328940,
+          "xor_best": 318496,
+          "best": 318496,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 85544,
+          "xor_best": 129208,
+          "best": 85544,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1113520
+    },
+    {
+      "file": "kitti_odometry_02_003495.bin",
+      "points": 128329,
+      "raw_bytes": 2053264,
+      "aos": {
+        "raw": 2053264,
+        "zstd3": 1517218,
+        "zstd19": 1487629,
+        "lz4": 1808060,
+        "lzma": 1265384,
+        "7z": 1264486
+      },
+      "soa": {
+        "raw": 2053264,
+        "zstd3": 1505770,
+        "zstd19": 1467281,
+        "lz4": 1758851,
+        "lzma": 1161236,
+        "7z": 1156179
+      },
+      "soa_xor": {
+        "raw": 2053264,
+        "zstd3": 1344784,
+        "zstd19": 1319574,
+        "lz4": 1873229,
+        "lzma": 1154984
+      },
+      "per_field": [
+        {
+          "plain_best": 367396,
+          "xor_best": 352520,
+          "best": 352520,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 374392,
+          "xor_best": 355688,
+          "best": 355688,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 332540,
+          "xor_best": 319784,
+          "best": 319784,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 87276,
+          "xor_best": 131868,
+          "best": 87276,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1115276
+    },
+    {
+      "file": "kitti_odometry_02_004660.bin",
+      "points": 126308,
+      "raw_bytes": 2020928,
+      "aos": {
+        "raw": 2020928,
+        "zstd3": 1474058,
+        "zstd19": 1451224,
+        "lz4": 1776019,
+        "lzma": 1217000,
+        "7z": 1214124
+      },
+      "soa": {
+        "raw": 2020928,
+        "zstd3": 1458136,
+        "zstd19": 1419840,
+        "lz4": 1701418,
+        "lzma": 1106816,
+        "7z": 1105577
+      },
+      "soa_xor": {
+        "raw": 2020928,
+        "zstd3": 1273502,
+        "zstd19": 1241731,
+        "lz4": 1782912,
+        "lzma": 1088708
+      },
+      "per_field": [
+        {
+          "plain_best": 364200,
+          "xor_best": 343120,
+          "best": 343120,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 338472,
+          "xor_best": 329416,
+          "best": 329416,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 330648,
+          "xor_best": 311636,
+          "best": 311636,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 74268,
+          "xor_best": 109056,
+          "best": 74268,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1058448
+    },
+    {
+      "file": "kitti_odometry_03_000200.bin",
+      "points": 124445,
+      "raw_bytes": 1991120,
+      "aos": {
+        "raw": 1991120,
+        "zstd3": 1468960,
+        "zstd19": 1438017,
+        "lz4": 1751123,
+        "lzma": 1234504,
+        "7z": 1234374
+      },
+      "soa": {
+        "raw": 1991120,
+        "zstd3": 1453469,
+        "zstd19": 1419190,
+        "lz4": 1693905,
+        "lzma": 1131756,
+        "7z": 1131271
+      },
+      "soa_xor": {
+        "raw": 1991120,
+        "zstd3": 1306890,
+        "zstd19": 1270941,
+        "lz4": 1796160,
+        "lzma": 1129648
+      },
+      "per_field": [
+        {
+          "plain_best": 360248,
+          "xor_best": 345576,
+          "best": 345576,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 360124,
+          "xor_best": 343748,
+          "best": 343748,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 332388,
+          "xor_best": 321880,
+          "best": 321880,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 81280,
+          "xor_best": 121548,
+          "best": 81280,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1092492
+    },
+    {
+      "file": "kitti_odometry_03_000400.bin",
+      "points": 123251,
+      "raw_bytes": 1972016,
+      "aos": {
+        "raw": 1972016,
+        "zstd3": 1452215,
+        "zstd19": 1424861,
+        "lz4": 1730877,
+        "lzma": 1220796,
+        "7z": 1219710
+      },
+      "soa": {
+        "raw": 1972016,
+        "zstd3": 1437890,
+        "zstd19": 1407463,
+        "lz4": 1673534,
+        "lzma": 1117596,
+        "7z": 1116029
+      },
+      "soa_xor": {
+        "raw": 1972016,
+        "zstd3": 1290220,
+        "zstd19": 1256291,
+        "lz4": 1774947,
+        "lzma": 1114120
+      },
+      "per_field": [
+        {
+          "plain_best": 356144,
+          "xor_best": 341188,
+          "best": 341188,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 355020,
+          "xor_best": 339564,
+          "best": 339564,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 330316,
+          "xor_best": 320856,
+          "best": 320856,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78924,
+          "xor_best": 117856,
+          "best": 78924,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1080540
+    },
+    {
+      "file": "kitti_odometry_03_000600.bin",
+      "points": 124317,
+      "raw_bytes": 1989072,
+      "aos": {
+        "raw": 1989072,
+        "zstd3": 1475050,
+        "zstd19": 1444776,
+        "lz4": 1751797,
+        "lzma": 1232056,
+        "7z": 1234705
+      },
+      "soa": {
+        "raw": 1989072,
+        "zstd3": 1452615,
+        "zstd19": 1408263,
+        "lz4": 1695812,
+        "lzma": 1133104,
+        "7z": 1133297
+      },
+      "soa_xor": {
+        "raw": 1989072,
+        "zstd3": 1318843,
+        "zstd19": 1281976,
+        "lz4": 1801404,
+        "lzma": 1140492
+      },
+      "per_field": [
+        {
+          "plain_best": 360756,
+          "xor_best": 348848,
+          "best": 348848,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 362524,
+          "xor_best": 349848,
+          "best": 349848,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 330756,
+          "xor_best": 320052,
+          "best": 320052,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 82684,
+          "xor_best": 125024,
+          "best": 82684,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1101440
+    },
+    {
+      "file": "kitti_odometry_03_000800.bin",
+      "points": 123285,
+      "raw_bytes": 1972560,
+      "aos": {
+        "raw": 1972560,
+        "zstd3": 1445114,
+        "zstd19": 1412482,
+        "lz4": 1724372,
+        "lzma": 1196284,
+        "7z": 1207393
+      },
+      "soa": {
+        "raw": 1972560,
+        "zstd3": 1436521,
+        "zstd19": 1398908,
+        "lz4": 1675843,
+        "lzma": 1102240,
+        "7z": 1102492
+      },
+      "soa_xor": {
+        "raw": 1972560,
+        "zstd3": 1277966,
+        "zstd19": 1244020,
+        "lz4": 1771627,
+        "lzma": 1095872
+      },
+      "per_field": [
+        {
+          "plain_best": 359220,
+          "xor_best": 340828,
+          "best": 340828,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 346612,
+          "xor_best": 342728,
+          "best": 342728,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 319776,
+          "xor_best": 307688,
+          "best": 307688,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78824,
+          "xor_best": 117948,
+          "best": 78824,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1070076
+    },
+    {
+      "file": "kitti_odometry_04_000000.bin",
+      "points": 124231,
+      "raw_bytes": 1987696,
+      "aos": {
+        "raw": 1987696,
+        "zstd3": 1442761,
+        "zstd19": 1408096,
+        "lz4": 1724859,
+        "lzma": 1182752,
+        "7z": 1183105
+      },
+      "soa": {
+        "raw": 1987696,
+        "zstd3": 1440148,
+        "zstd19": 1387955,
+        "lz4": 1681940,
+        "lzma": 1077684,
+        "7z": 1078211
+      },
+      "soa_xor": {
+        "raw": 1987696,
+        "zstd3": 1251176,
+        "zstd19": 1223545,
+        "lz4": 1754652,
+        "lzma": 1065484
+      },
+      "per_field": [
+        {
+          "plain_best": 351972,
+          "xor_best": 336432,
+          "best": 336432,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 348672,
+          "xor_best": 325316,
+          "best": 325316,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 304748,
+          "xor_best": 295116,
+          "best": 295116,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 75728,
+          "xor_best": 111580,
+          "best": 75728,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1032600
+    },
+    {
+      "file": "kitti_odometry_04_000068.bin",
+      "points": 126207,
+      "raw_bytes": 2019312,
+      "aos": {
+        "raw": 2019312,
+        "zstd3": 1484855,
+        "zstd19": 1460404,
+        "lz4": 1778565,
+        "lzma": 1230752,
+        "7z": 1231371
+      },
+      "soa": {
+        "raw": 2019312,
+        "zstd3": 1470336,
+        "zstd19": 1409930,
+        "lz4": 1724809,
+        "lzma": 1123156,
+        "7z": 1123137
+      },
+      "soa_xor": {
+        "raw": 2019312,
+        "zstd3": 1316512,
+        "zstd19": 1278919,
+        "lz4": 1831179,
+        "lzma": 1129576
+      },
+      "per_field": [
+        {
+          "plain_best": 365812,
+          "xor_best": 354524,
+          "best": 354524,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 349612,
+          "xor_best": 334888,
+          "best": 334888,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 324868,
+          "xor_best": 313668,
+          "best": 313668,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 85252,
+          "xor_best": 128240,
+          "best": 85252,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1088340
+    },
+    {
+      "file": "kitti_odometry_04_000135.bin",
+      "points": 125331,
+      "raw_bytes": 2005296,
+      "aos": {
+        "raw": 2005296,
+        "zstd3": 1478280,
+        "zstd19": 1452179,
+        "lz4": 1768677,
+        "lzma": 1235788,
+        "7z": 1234273
+      },
+      "soa": {
+        "raw": 2005296,
+        "zstd3": 1463359,
+        "zstd19": 1416937,
+        "lz4": 1714863,
+        "lzma": 1127916,
+        "7z": 1127654
+      },
+      "soa_xor": {
+        "raw": 2005296,
+        "zstd3": 1312930,
+        "zstd19": 1275656,
+        "lz4": 1810001,
+        "lzma": 1126844
+      },
+      "per_field": [
+        {
+          "plain_best": 363528,
+          "xor_best": 347524,
+          "best": 347524,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 351736,
+          "xor_best": 337524,
+          "best": 337524,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 331760,
+          "xor_best": 319792,
+          "best": 319792,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 83040,
+          "xor_best": 124308,
+          "best": 83040,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1087888
+    },
+    {
+      "file": "kitti_odometry_04_000202.bin",
+      "points": 125764,
+      "raw_bytes": 2012224,
+      "aos": {
+        "raw": 2012224,
+        "zstd3": 1485917,
+        "zstd19": 1452526,
+        "lz4": 1776428,
+        "lzma": 1248460,
+        "7z": 1251092
+      },
+      "soa": {
+        "raw": 2012224,
+        "zstd3": 1471162,
+        "zstd19": 1430928,
+        "lz4": 1726361,
+        "lzma": 1151624,
+        "7z": 1148673
+      },
+      "soa_xor": {
+        "raw": 2012224,
+        "zstd3": 1344103,
+        "zstd19": 1302270,
+        "lz4": 1835929,
+        "lzma": 1158176
+      },
+      "per_field": [
+        {
+          "plain_best": 368028,
+          "xor_best": 353072,
+          "best": 353072,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 364568,
+          "xor_best": 348352,
+          "best": 348352,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 335752,
+          "xor_best": 326472,
+          "best": 326472,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 87052,
+          "xor_best": 132376,
+          "best": 87052,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1114956
+    },
+    {
+      "file": "kitti_odometry_04_000270.bin",
+      "points": 122676,
+      "raw_bytes": 1962816,
+      "aos": {
+        "raw": 1962816,
+        "zstd3": 1451131,
+        "zstd19": 1416035,
+        "lz4": 1731993,
+        "lzma": 1222248,
+        "7z": 1222034
+      },
+      "soa": {
+        "raw": 1962816,
+        "zstd3": 1433761,
+        "zstd19": 1396318,
+        "lz4": 1677696,
+        "lzma": 1120516,
+        "7z": 1119305
+      },
+      "soa_xor": {
+        "raw": 1962816,
+        "zstd3": 1305024,
+        "zstd19": 1269576,
+        "lz4": 1781943,
+        "lzma": 1123136
+      },
+      "per_field": [
+        {
+          "plain_best": 357996,
+          "xor_best": 345064,
+          "best": 345064,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 352336,
+          "xor_best": 337408,
+          "best": 337408,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 328668,
+          "xor_best": 315456,
+          "best": 315456,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 83428,
+          "xor_best": 127816,
+          "best": 83428,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1081364
+    },
+    {
+      "file": "kitti_odometry_05_000000.bin",
+      "points": 126956,
+      "raw_bytes": 2031296,
+      "aos": {
+        "raw": 2031296,
+        "zstd3": 1488909,
+        "zstd19": 1458790,
+        "lz4": 1778474,
+        "lzma": 1227232,
+        "7z": 1228232
+      },
+      "soa": {
+        "raw": 2031296,
+        "zstd3": 1480399,
+        "zstd19": 1429183,
+        "lz4": 1730034,
+        "lzma": 1116940,
+        "7z": 1116577
+      },
+      "soa_xor": {
+        "raw": 2031296,
+        "zstd3": 1296535,
+        "zstd19": 1258572,
+        "lz4": 1818901,
+        "lzma": 1107180
+      },
+      "per_field": [
+        {
+          "plain_best": 360340,
+          "xor_best": 344440,
+          "best": 344440,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 356196,
+          "xor_best": 337664,
+          "best": 337664,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 320444,
+          "xor_best": 307720,
+          "best": 307720,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 81072,
+          "xor_best": 120396,
+          "best": 81072,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1070904
+    },
+    {
+      "file": "kitti_odometry_05_000690.bin",
+      "points": 126163,
+      "raw_bytes": 2018608,
+      "aos": {
+        "raw": 2018608,
+        "zstd3": 1486849,
+        "zstd19": 1465066,
+        "lz4": 1779836,
+        "lzma": 1232848,
+        "7z": 1233326
+      },
+      "soa": {
+        "raw": 2018608,
+        "zstd3": 1475628,
+        "zstd19": 1421738,
+        "lz4": 1719045,
+        "lzma": 1120364,
+        "7z": 1119019
+      },
+      "soa_xor": {
+        "raw": 2018608,
+        "zstd3": 1301209,
+        "zstd19": 1262622,
+        "lz4": 1809901,
+        "lzma": 1110008
+      },
+      "per_field": [
+        {
+          "plain_best": 367168,
+          "xor_best": 347036,
+          "best": 347036,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 343328,
+          "xor_best": 331404,
+          "best": 331404,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 328260,
+          "xor_best": 311040,
+          "best": 311040,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 82268,
+          "xor_best": 123172,
+          "best": 82268,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1071756
+    },
+    {
+      "file": "kitti_odometry_05_001380.bin",
+      "points": 118029,
+      "raw_bytes": 1888464,
+      "aos": {
+        "raw": 1888464,
+        "zstd3": 1399930,
+        "zstd19": 1379169,
+        "lz4": 1675340,
+        "lzma": 1177500,
+        "7z": 1175134
+      },
+      "soa": {
+        "raw": 1888464,
+        "zstd3": 1383807,
+        "zstd19": 1338547,
+        "lz4": 1605862,
+        "lzma": 1076344,
+        "7z": 1074690
+      },
+      "soa_xor": {
+        "raw": 1888464,
+        "zstd3": 1247467,
+        "zstd19": 1208868,
+        "lz4": 1705196,
+        "lzma": 1076748
+      },
+      "per_field": [
+        {
+          "plain_best": 343160,
+          "xor_best": 330088,
+          "best": 330088,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 335168,
+          "xor_best": 322500,
+          "best": 322500,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 321720,
+          "xor_best": 308716,
+          "best": 308716,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 77064,
+          "xor_best": 117548,
+          "best": 77064,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1038376
+    },
+    {
+      "file": "kitti_odometry_05_002070.bin",
+      "points": 125538,
+      "raw_bytes": 2008608,
+      "aos": {
+        "raw": 2008608,
+        "zstd3": 1481413,
+        "zstd19": 1452949,
+        "lz4": 1767280,
+        "lzma": 1222640,
+        "7z": 1233772
+      },
+      "soa": {
+        "raw": 2008608,
+        "zstd3": 1471871,
+        "zstd19": 1419975,
+        "lz4": 1712911,
+        "lzma": 1128704,
+        "7z": 1129283
+      },
+      "soa_xor": {
+        "raw": 2008608,
+        "zstd3": 1313977,
+        "zstd19": 1276988,
+        "lz4": 1807451,
+        "lzma": 1131612
+      },
+      "per_field": [
+        {
+          "plain_best": 358984,
+          "xor_best": 347524,
+          "best": 347524,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 363668,
+          "xor_best": 348576,
+          "best": 348576,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 324756,
+          "xor_best": 313928,
+          "best": 313928,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 82804,
+          "xor_best": 124952,
+          "best": 82804,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1092840
+    },
+    {
+      "file": "kitti_odometry_05_002760.bin",
+      "points": 121491,
+      "raw_bytes": 1943856,
+      "aos": {
+        "raw": 1943856,
+        "zstd3": 1425795,
+        "zstd19": 1399934,
+        "lz4": 1706263,
+        "lzma": 1184804,
+        "7z": 1184043
+      },
+      "soa": {
+        "raw": 1943856,
+        "zstd3": 1414083,
+        "zstd19": 1364438,
+        "lz4": 1652229,
+        "lzma": 1078680,
+        "7z": 1078467
+      },
+      "soa_xor": {
+        "raw": 1943856,
+        "zstd3": 1253714,
+        "zstd19": 1217327,
+        "lz4": 1738742,
+        "lzma": 1072572
+      },
+      "per_field": [
+        {
+          "plain_best": 350124,
+          "xor_best": 333644,
+          "best": 333644,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 340396,
+          "xor_best": 325348,
+          "best": 325348,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 312172,
+          "xor_best": 298800,
+          "best": 298800,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78084,
+          "xor_best": 117216,
+          "best": 78084,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1035884
+    },
+    {
+      "file": "kitti_odometry_06_000000.bin",
+      "points": 123020,
+      "raw_bytes": 1968320,
+      "aos": {
+        "raw": 1968320,
+        "zstd3": 1439349,
+        "zstd19": 1408450,
+        "lz4": 1719114,
+        "lzma": 1194896,
+        "7z": 1195660
+      },
+      "soa": {
+        "raw": 1968320,
+        "zstd3": 1432740,
+        "zstd19": 1384065,
+        "lz4": 1672551,
+        "lzma": 1092352,
+        "7z": 1092407
+      },
+      "soa_xor": {
+        "raw": 1968320,
+        "zstd3": 1265071,
+        "zstd19": 1245978,
+        "lz4": 1752909,
+        "lzma": 1085132
+      },
+      "per_field": [
+        {
+          "plain_best": 355440,
+          "xor_best": 339028,
+          "best": 339028,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 344612,
+          "xor_best": 329308,
+          "best": 329308,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 315084,
+          "xor_best": 303208,
+          "best": 303208,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78224,
+          "xor_best": 116644,
+          "best": 78224,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1049776
+    },
+    {
+      "file": "kitti_odometry_06_000275.bin",
+      "points": 122585,
+      "raw_bytes": 1961360,
+      "aos": {
+        "raw": 1961360,
+        "zstd3": 1441642,
+        "zstd19": 1419711,
+        "lz4": 1720825,
+        "lzma": 1193372,
+        "7z": 1193838
+      },
+      "soa": {
+        "raw": 1961360,
+        "zstd3": 1435146,
+        "zstd19": 1388140,
+        "lz4": 1664945,
+        "lzma": 1093576,
+        "7z": 1092394
+      },
+      "soa_xor": {
+        "raw": 1961360,
+        "zstd3": 1268533,
+        "zstd19": 1232417,
+        "lz4": 1755034,
+        "lzma": 1090672
+      },
+      "per_field": [
+        {
+          "plain_best": 357732,
+          "xor_best": 339100,
+          "best": 339100,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 344544,
+          "xor_best": 331720,
+          "best": 331720,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 314120,
+          "xor_best": 303384,
+          "best": 303384,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78744,
+          "xor_best": 118276,
+          "best": 78744,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1052956
+    },
+    {
+      "file": "kitti_odometry_06_000550.bin",
+      "points": 119563,
+      "raw_bytes": 1913008,
+      "aos": {
+        "raw": 1913008,
+        "zstd3": 1407742,
+        "zstd19": 1382493,
+        "lz4": 1679741,
+        "lzma": 1180116,
+        "7z": 1179917
+      },
+      "soa": {
+        "raw": 1913008,
+        "zstd3": 1394638,
+        "zstd19": 1352885,
+        "lz4": 1625440,
+        "lzma": 1081592,
+        "7z": 1081476
+      },
+      "soa_xor": {
+        "raw": 1913008,
+        "zstd3": 1256079,
+        "zstd19": 1220125,
+        "lz4": 1725942,
+        "lzma": 1081124
+      },
+      "per_field": [
+        {
+          "plain_best": 346120,
+          "xor_best": 332316,
+          "best": 332316,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 342480,
+          "xor_best": 325588,
+          "best": 325588,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 316672,
+          "xor_best": 307120,
+          "best": 307120,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78508,
+          "xor_best": 118472,
+          "best": 78508,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1043540
+    },
+    {
+      "file": "kitti_odometry_06_000825.bin",
+      "points": 123959,
+      "raw_bytes": 1983344,
+      "aos": {
+        "raw": 1983344,
+        "zstd3": 1456597,
+        "zstd19": 1428946,
+        "lz4": 1739179,
+        "lzma": 1209060,
+        "7z": 1209377
+      },
+      "soa": {
+        "raw": 1983344,
+        "zstd3": 1445411,
+        "zstd19": 1392013,
+        "lz4": 1687355,
+        "lzma": 1104976,
+        "7z": 1103662
+      },
+      "soa_xor": {
+        "raw": 1983344,
+        "zstd3": 1284264,
+        "zstd19": 1245986,
+        "lz4": 1776379,
+        "lzma": 1100068
+      },
+      "per_field": [
+        {
+          "plain_best": 359916,
+          "xor_best": 342492,
+          "best": 342492,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 347256,
+          "xor_best": 331032,
+          "best": 331032,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 318536,
+          "xor_best": 308400,
+          "best": 308400,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 80536,
+          "xor_best": 120344,
+          "best": 80536,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1062468
+    },
+    {
+      "file": "kitti_odometry_06_001100.bin",
+      "points": 122139,
+      "raw_bytes": 1954224,
+      "aos": {
+        "raw": 1954224,
+        "zstd3": 1416423,
+        "zstd19": 1384159,
+        "lz4": 1697470,
+        "lzma": 1164980,
+        "7z": 1168094
+      },
+      "soa": {
+        "raw": 1954224,
+        "zstd3": 1416794,
+        "zstd19": 1363127,
+        "lz4": 1660398,
+        "lzma": 1065464,
+        "7z": 1067845
+      },
+      "soa_xor": {
+        "raw": 1954224,
+        "zstd3": 1241050,
+        "zstd19": 1203894,
+        "lz4": 1732036,
+        "lzma": 1060248
+      },
+      "per_field": [
+        {
+          "plain_best": 350464,
+          "xor_best": 333800,
+          "best": 333800,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 337776,
+          "xor_best": 327540,
+          "best": 327540,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 303236,
+          "xor_best": 294060,
+          "best": 294060,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 75700,
+          "xor_best": 112324,
+          "best": 75700,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1031108
+    },
+    {
+      "file": "kitti_odometry_07_000000.bin",
+      "points": 122626,
+      "raw_bytes": 1962016,
+      "aos": {
+        "raw": 1962016,
+        "zstd3": 1430402,
+        "zstd19": 1401830,
+        "lz4": 1709175,
+        "lzma": 1167824,
+        "7z": 1167885
+      },
+      "soa": {
+        "raw": 1962016,
+        "zstd3": 1426492,
+        "zstd19": 1353147,
+        "lz4": 1663013,
+        "lzma": 1060664,
+        "7z": 1060936
+      },
+      "soa_xor": {
+        "raw": 1962016,
+        "zstd3": 1240257,
+        "zstd19": 1202871,
+        "lz4": 1721577,
+        "lzma": 1053504
+      },
+      "per_field": [
+        {
+          "plain_best": 349936,
+          "xor_best": 334552,
+          "best": 334552,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 337236,
+          "xor_best": 325516,
+          "best": 325516,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 300232,
+          "xor_best": 285320,
+          "best": 285320,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 74892,
+          "xor_best": 110960,
+          "best": 74892,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1020288
+    },
+    {
+      "file": "kitti_odometry_07_000275.bin",
+      "points": 125738,
+      "raw_bytes": 2011808,
+      "aos": {
+        "raw": 2011808,
+        "zstd3": 1479488,
+        "zstd19": 1463429,
+        "lz4": 1772183,
+        "lzma": 1228748,
+        "7z": 1228090
+      },
+      "soa": {
+        "raw": 2011808,
+        "zstd3": 1464540,
+        "zstd19": 1415777,
+        "lz4": 1716574,
+        "lzma": 1120912,
+        "7z": 1118388
+      },
+      "soa_xor": {
+        "raw": 2011808,
+        "zstd3": 1297001,
+        "zstd19": 1256775,
+        "lz4": 1801724,
+        "lzma": 1106852
+      },
+      "per_field": [
+        {
+          "plain_best": 364036,
+          "xor_best": 344196,
+          "best": 344196,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 352164,
+          "xor_best": 336868,
+          "best": 336868,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 325588,
+          "xor_best": 306536,
+          "best": 306536,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 81492,
+          "xor_best": 122328,
+          "best": 81492,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1069100
+    },
+    {
+      "file": "kitti_odometry_07_000550.bin",
+      "points": 126343,
+      "raw_bytes": 2021488,
+      "aos": {
+        "raw": 2021488,
+        "zstd3": 1492052,
+        "zstd19": 1462043,
+        "lz4": 1780749,
+        "lzma": 1241300,
+        "7z": 1245585
+      },
+      "soa": {
+        "raw": 2021488,
+        "zstd3": 1481494,
+        "zstd19": 1433645,
+        "lz4": 1722135,
+        "lzma": 1138128,
+        "7z": 1136862
+      },
+      "soa_xor": {
+        "raw": 2021488,
+        "zstd3": 1318323,
+        "zstd19": 1286806,
+        "lz4": 1811865,
+        "lzma": 1136848
+      },
+      "per_field": [
+        {
+          "plain_best": 362644,
+          "xor_best": 348992,
+          "best": 348992,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 369044,
+          "xor_best": 352140,
+          "best": 352140,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 328872,
+          "xor_best": 316876,
+          "best": 316876,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 81072,
+          "xor_best": 121956,
+          "best": 81072,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1099088
+    },
+    {
+      "file": "kitti_odometry_07_000825.bin",
+      "points": 118172,
+      "raw_bytes": 1890752,
+      "aos": {
+        "raw": 1890752,
+        "zstd3": 1373251,
+        "zstd19": 1367217,
+        "lz4": 1649538,
+        "lzma": 1124984,
+        "7z": 1126148
+      },
+      "soa": {
+        "raw": 1890752,
+        "zstd3": 1369294,
+        "zstd19": 1305861,
+        "lz4": 1599039,
+        "lzma": 1019456,
+        "7z": 1021029
+      },
+      "soa_xor": {
+        "raw": 1890752,
+        "zstd3": 1183542,
+        "zstd19": 1146097,
+        "lz4": 1656777,
+        "lzma": 1005500
+      },
+      "per_field": [
+        {
+          "plain_best": 337584,
+          "xor_best": 319976,
+          "best": 319976,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 317172,
+          "xor_best": 303016,
+          "best": 303016,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 295004,
+          "xor_best": 279920,
+          "best": 279920,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 70696,
+          "xor_best": 103976,
+          "best": 70696,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 973616
+    },
+    {
+      "file": "kitti_odometry_07_001100.bin",
+      "points": 115982,
+      "raw_bytes": 1855712,
+      "aos": {
+        "raw": 1855712,
+        "zstd3": 1364015,
+        "zstd19": 1337330,
+        "lz4": 1626927,
+        "lzma": 1111164,
+        "7z": 1114956
+      },
+      "soa": {
+        "raw": 1855712,
+        "zstd3": 1353129,
+        "zstd19": 1255994,
+        "lz4": 1575584,
+        "lzma": 1007688,
+        "7z": 1007200
+      },
+      "soa_xor": {
+        "raw": 1855712,
+        "zstd3": 1180585,
+        "zstd19": 1147949,
+        "lz4": 1628234,
+        "lzma": 992572
+      },
+      "per_field": [
+        {
+          "plain_best": 328848,
+          "xor_best": 311188,
+          "best": 311188,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 316388,
+          "xor_best": 303180,
+          "best": 303180,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 289444,
+          "xor_best": 273476,
+          "best": 273476,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 74096,
+          "xor_best": 110940,
+          "best": 74096,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 961948
+    },
+    {
+      "file": "kitti_odometry_08_000000.bin",
+      "points": 123389,
+      "raw_bytes": 1974224,
+      "aos": {
+        "raw": 1974224,
+        "zstd3": 1460453,
+        "zstd19": 1426494,
+        "lz4": 1744212,
+        "lzma": 1213824,
+        "7z": 1214032
+      },
+      "soa": {
+        "raw": 1974224,
+        "zstd3": 1449514,
+        "zstd19": 1416968,
+        "lz4": 1681625,
+        "lzma": 1113788,
+        "7z": 1113203
+      },
+      "soa_xor": {
+        "raw": 1974224,
+        "zstd3": 1290193,
+        "zstd19": 1258060,
+        "lz4": 1785641,
+        "lzma": 1113028
+      },
+      "per_field": [
+        {
+          "plain_best": 354692,
+          "xor_best": 340040,
+          "best": 340040,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 353820,
+          "xor_best": 335020,
+          "best": 335020,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 324868,
+          "xor_best": 318700,
+          "best": 318700,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 81512,
+          "xor_best": 123024,
+          "best": 81512,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1075280
+    },
+    {
+      "file": "kitti_odometry_08_001018.bin",
+      "points": 126739,
+      "raw_bytes": 2027824,
+      "aos": {
+        "raw": 2027824,
+        "zstd3": 1486215,
+        "zstd19": 1453012,
+        "lz4": 1773146,
+        "lzma": 1241720,
+        "7z": 1246568
+      },
+      "soa": {
+        "raw": 2027824,
+        "zstd3": 1474561,
+        "zstd19": 1436429,
+        "lz4": 1724421,
+        "lzma": 1143068,
+        "7z": 1141746
+      },
+      "soa_xor": {
+        "raw": 2027824,
+        "zstd3": 1324256,
+        "zstd19": 1287210,
+        "lz4": 1825105,
+        "lzma": 1142388
+      },
+      "per_field": [
+        {
+          "plain_best": 362688,
+          "xor_best": 349224,
+          "best": 349224,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 369684,
+          "xor_best": 352728,
+          "best": 352728,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 331008,
+          "xor_best": 322372,
+          "best": 322372,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 81564,
+          "xor_best": 122232,
+          "best": 81564,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1105896
+    },
+    {
+      "file": "kitti_odometry_08_002035.bin",
+      "points": 124534,
+      "raw_bytes": 1992544,
+      "aos": {
+        "raw": 1992544,
+        "zstd3": 1482195,
+        "zstd19": 1457692,
+        "lz4": 1768878,
+        "lzma": 1250280,
+        "7z": 1250248
+      },
+      "soa": {
+        "raw": 1992544,
+        "zstd3": 1464151,
+        "zstd19": 1428227,
+        "lz4": 1702265,
+        "lzma": 1146908,
+        "7z": 1146383
+      },
+      "soa_xor": {
+        "raw": 1992544,
+        "zstd3": 1330436,
+        "zstd19": 1291924,
+        "lz4": 1813836,
+        "lzma": 1153544
+      },
+      "per_field": [
+        {
+          "plain_best": 366856,
+          "xor_best": 352228,
+          "best": 352228,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 357712,
+          "xor_best": 345832,
+          "best": 345832,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 339920,
+          "xor_best": 327212,
+          "best": 327212,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 85332,
+          "xor_best": 129880,
+          "best": 85332,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1110612
+    },
+    {
+      "file": "kitti_odometry_08_003052.bin",
+      "points": 124459,
+      "raw_bytes": 1991344,
+      "aos": {
+        "raw": 1991344,
+        "zstd3": 1473846,
+        "zstd19": 1458009,
+        "lz4": 1756735,
+        "lzma": 1231948,
+        "7z": 1233425
+      },
+      "soa": {
+        "raw": 1991344,
+        "zstd3": 1462099,
+        "zstd19": 1428354,
+        "lz4": 1701046,
+        "lzma": 1127384,
+        "7z": 1126995
+      },
+      "soa_xor": {
+        "raw": 1991344,
+        "zstd3": 1315341,
+        "zstd19": 1274789,
+        "lz4": 1816138,
+        "lzma": 1133068
+      },
+      "per_field": [
+        {
+          "plain_best": 358116,
+          "xor_best": 344840,
+          "best": 344840,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 359428,
+          "xor_best": 344180,
+          "best": 344180,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 326664,
+          "xor_best": 318696,
+          "best": 318696,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 85396,
+          "xor_best": 129920,
+          "best": 85396,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1093120
+    },
+    {
+      "file": "kitti_odometry_08_004070.bin",
+      "points": 122346,
+      "raw_bytes": 1957536,
+      "aos": {
+        "raw": 1957536,
+        "zstd3": 1425906,
+        "zstd19": 1391233,
+        "lz4": 1702252,
+        "lzma": 1170100,
+        "7z": 1168289
+      },
+      "soa": {
+        "raw": 1957536,
+        "zstd3": 1417212,
+        "zstd19": 1359106,
+        "lz4": 1659156,
+        "lzma": 1063968,
+        "7z": 1063001
+      },
+      "soa_xor": {
+        "raw": 1957536,
+        "zstd3": 1236722,
+        "zstd19": 1201275,
+        "lz4": 1734505,
+        "lzma": 1051084
+      },
+      "per_field": [
+        {
+          "plain_best": 348048,
+          "xor_best": 329928,
+          "best": 329928,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 340280,
+          "xor_best": 323652,
+          "best": 323652,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 300516,
+          "xor_best": 286736,
+          "best": 286736,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 76648,
+          "xor_best": 114020,
+          "best": 76648,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1016972
+    },
+    {
+      "file": "kitti_odometry_09_000000.bin",
+      "points": 126997,
+      "raw_bytes": 2031952,
+      "aos": {
+        "raw": 2031952,
+        "zstd3": 1488933,
+        "zstd19": 1457588,
+        "lz4": 1777150,
+        "lzma": 1247728,
+        "7z": 1248083
+      },
+      "soa": {
+        "raw": 2031952,
+        "zstd3": 1480741,
+        "zstd19": 1444824,
+        "lz4": 1726913,
+        "lzma": 1143304,
+        "7z": 1142498
+      },
+      "soa_xor": {
+        "raw": 2031952,
+        "zstd3": 1330084,
+        "zstd19": 1298014,
+        "lz4": 1834172,
+        "lzma": 1146988
+      },
+      "per_field": [
+        {
+          "plain_best": 364304,
+          "xor_best": 350992,
+          "best": 350992,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 368580,
+          "xor_best": 361256,
+          "best": 361256,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 331896,
+          "xor_best": 323628,
+          "best": 323628,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 82484,
+          "xor_best": 123852,
+          "best": 82484,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1118368
+    },
+    {
+      "file": "kitti_odometry_09_000398.bin",
+      "points": 125247,
+      "raw_bytes": 2003952,
+      "aos": {
+        "raw": 2003952,
+        "zstd3": 1481640,
+        "zstd19": 1450917,
+        "lz4": 1767810,
+        "lzma": 1244388,
+        "7z": 1242657
+      },
+      "soa": {
+        "raw": 2003952,
+        "zstd3": 1470252,
+        "zstd19": 1429544,
+        "lz4": 1711556,
+        "lzma": 1137860,
+        "7z": 1137087
+      },
+      "soa_xor": {
+        "raw": 2003952,
+        "zstd3": 1321645,
+        "zstd19": 1291940,
+        "lz4": 1813151,
+        "lzma": 1140620
+      },
+      "per_field": [
+        {
+          "plain_best": 360496,
+          "xor_best": 346824,
+          "best": 346824,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 363256,
+          "xor_best": 348856,
+          "best": 348856,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 333416,
+          "xor_best": 322808,
+          "best": 322808,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 83324,
+          "xor_best": 126004,
+          "best": 83324,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1101820
+    },
+    {
+      "file": "kitti_odometry_09_000795.bin",
+      "points": 122837,
+      "raw_bytes": 1965392,
+      "aos": {
+        "raw": 1965392,
+        "zstd3": 1445922,
+        "zstd19": 1419282,
+        "lz4": 1728334,
+        "lzma": 1199236,
+        "7z": 1201808
+      },
+      "soa": {
+        "raw": 1965392,
+        "zstd3": 1431114,
+        "zstd19": 1378660,
+        "lz4": 1673357,
+        "lzma": 1093088,
+        "7z": 1092702
+      },
+      "soa_xor": {
+        "raw": 1965392,
+        "zstd3": 1268894,
+        "zstd19": 1231002,
+        "lz4": 1760780,
+        "lzma": 1086348
+      },
+      "per_field": [
+        {
+          "plain_best": 354476,
+          "xor_best": 337812,
+          "best": 337812,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 344380,
+          "xor_best": 327952,
+          "best": 327952,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 316232,
+          "xor_best": 301516,
+          "best": 301516,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 80276,
+          "xor_best": 120932,
+          "best": 80276,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1047564
+    },
+    {
+      "file": "kitti_odometry_09_001192.bin",
+      "points": 118432,
+      "raw_bytes": 1894912,
+      "aos": {
+        "raw": 1894912,
+        "zstd3": 1380706,
+        "zstd19": 1355607,
+        "lz4": 1659296,
+        "lzma": 1140588,
+        "7z": 1140644
+      },
+      "soa": {
+        "raw": 1894912,
+        "zstd3": 1377058,
+        "zstd19": 1338850,
+        "lz4": 1599135,
+        "lzma": 1040408,
+        "7z": 1039358
+      },
+      "soa_xor": {
+        "raw": 1894912,
+        "zstd3": 1201992,
+        "zstd19": 1169045,
+        "lz4": 1667926,
+        "lzma": 1028724
+      },
+      "per_field": [
+        {
+          "plain_best": 343336,
+          "xor_best": 325104,
+          "best": 325104,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 323184,
+          "xor_best": 312100,
+          "best": 312100,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 307076,
+          "xor_best": 294432,
+          "best": 294432,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 69092,
+          "xor_best": 101888,
+          "best": 69092,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1000736
+    },
+    {
+      "file": "kitti_odometry_09_001590.bin",
+      "points": 126310,
+      "raw_bytes": 2020960,
+      "aos": {
+        "raw": 2020960,
+        "zstd3": 1480343,
+        "zstd19": 1447640,
+        "lz4": 1767090,
+        "lzma": 1241144,
+        "7z": 1241098
+      },
+      "soa": {
+        "raw": 2020960,
+        "zstd3": 1471761,
+        "zstd19": 1439732,
+        "lz4": 1722076,
+        "lzma": 1137272,
+        "7z": 1136865
+      },
+      "soa_xor": {
+        "raw": 2020960,
+        "zstd3": 1330013,
+        "zstd19": 1291739,
+        "lz4": 1827090,
+        "lzma": 1146844
+      },
+      "per_field": [
+        {
+          "plain_best": 360668,
+          "xor_best": 349912,
+          "best": 349912,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 366920,
+          "xor_best": 351564,
+          "best": 351564,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 331736,
+          "xor_best": 324520,
+          "best": 324520,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 82484,
+          "xor_best": 124040,
+          "best": 82484,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1108488
+    },
+    {
+      "file": "kitti_odometry_10_000000.bin",
+      "points": 121184,
+      "raw_bytes": 1938944,
+      "aos": {
+        "raw": 1938944,
+        "zstd3": 1423912,
+        "zstd19": 1393040,
+        "lz4": 1698216,
+        "lzma": 1193316,
+        "7z": 1195262
+      },
+      "soa": {
+        "raw": 1938944,
+        "zstd3": 1415085,
+        "zstd19": 1376420,
+        "lz4": 1650303,
+        "lzma": 1097552,
+        "7z": 1096596
+      },
+      "soa_xor": {
+        "raw": 1938944,
+        "zstd3": 1275020,
+        "zstd19": 1241458,
+        "lz4": 1743789,
+        "lzma": 1101500
+      },
+      "per_field": [
+        {
+          "plain_best": 353232,
+          "xor_best": 339228,
+          "best": 339228,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 350112,
+          "xor_best": 337312,
+          "best": 337312,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 319384,
+          "xor_best": 311756,
+          "best": 311756,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 77560,
+          "xor_best": 117056,
+          "best": 77560,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1065864
+    },
+    {
+      "file": "kitti_odometry_10_000300.bin",
+      "points": 124583,
+      "raw_bytes": 1993328,
+      "aos": {
+        "raw": 1993328,
+        "zstd3": 1487721,
+        "zstd19": 1456153,
+        "lz4": 1773514,
+        "lzma": 1248188,
+        "7z": 1255147
+      },
+      "soa": {
+        "raw": 1993328,
+        "zstd3": 1467702,
+        "zstd19": 1434618,
+        "lz4": 1703630,
+        "lzma": 1157368,
+        "7z": 1154454
+      },
+      "soa_xor": {
+        "raw": 1993328,
+        "zstd3": 1328560,
+        "zstd19": 1302199,
+        "lz4": 1810320,
+        "lzma": 1152792
+      },
+      "per_field": [
+        {
+          "plain_best": 367376,
+          "xor_best": 350956,
+          "best": 350956,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 364032,
+          "xor_best": 348108,
+          "best": 348108,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 343868,
+          "xor_best": 331068,
+          "best": 331068,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 83516,
+          "xor_best": 125848,
+          "best": 83516,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1113656
+    },
+    {
+      "file": "kitti_odometry_10_000600.bin",
+      "points": 127990,
+      "raw_bytes": 2047840,
+      "aos": {
+        "raw": 2047840,
+        "zstd3": 1506661,
+        "zstd19": 1478618,
+        "lz4": 1801095,
+        "lzma": 1256928,
+        "7z": 1257544
+      },
+      "soa": {
+        "raw": 2047840,
+        "zstd3": 1497350,
+        "zstd19": 1455540,
+        "lz4": 1739163,
+        "lzma": 1144128,
+        "7z": 1142801
+      },
+      "soa_xor": {
+        "raw": 2047840,
+        "zstd3": 1319596,
+        "zstd19": 1284655,
+        "lz4": 1818317,
+        "lzma": 1130352
+      },
+      "per_field": [
+        {
+          "plain_best": 368724,
+          "xor_best": 352380,
+          "best": 352380,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 362828,
+          "xor_best": 344296,
+          "best": 344296,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 338168,
+          "xor_best": 321496,
+          "best": 321496,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 78148,
+          "xor_best": 115768,
+          "best": 78148,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1096328
+    },
+    {
+      "file": "kitti_odometry_10_000900.bin",
+      "points": 128309,
+      "raw_bytes": 2052944,
+      "aos": {
+        "raw": 2052944,
+        "zstd3": 1518143,
+        "zstd19": 1489492,
+        "lz4": 1813216,
+        "lzma": 1268164,
+        "7z": 1272049
+      },
+      "soa": {
+        "raw": 2052944,
+        "zstd3": 1508939,
+        "zstd19": 1475857,
+        "lz4": 1745768,
+        "lzma": 1167980,
+        "7z": 1162822
+      },
+      "soa_xor": {
+        "raw": 2052944,
+        "zstd3": 1341588,
+        "zstd19": 1305520,
+        "lz4": 1845668,
+        "lzma": 1160660
+      },
+      "per_field": [
+        {
+          "plain_best": 373312,
+          "xor_best": 356244,
+          "best": 356244,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 374136,
+          "xor_best": 354528,
+          "best": 354528,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 340388,
+          "xor_best": 329728,
+          "best": 329728,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 82592,
+          "xor_best": 123248,
+          "best": 82592,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1123100
+    },
+    {
+      "file": "kitti_odometry_10_001200.bin",
+      "points": 127770,
+      "raw_bytes": 2044320,
+      "aos": {
+        "raw": 2044320,
+        "zstd3": 1517691,
+        "zstd19": 1493808,
+        "lz4": 1809874,
+        "lzma": 1251476,
+        "7z": 1251243
+      },
+      "soa": {
+        "raw": 2044320,
+        "zstd3": 1503709,
+        "zstd19": 1442528,
+        "lz4": 1749397,
+        "lzma": 1140028,
+        "7z": 1138980
+      },
+      "soa_xor": {
+        "raw": 2044320,
+        "zstd3": 1330766,
+        "zstd19": 1291661,
+        "lz4": 1849310,
+        "lzma": 1134824
+      },
+      "per_field": [
+        {
+          "plain_best": 367444,
+          "xor_best": 350812,
+          "best": 350812,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 356668,
+          "xor_best": 341912,
+          "best": 341912,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 330700,
+          "xor_best": 314132,
+          "best": 314132,
+          "mode": "xor"
+        },
+        {
+          "plain_best": 86780,
+          "xor_best": 130788,
+          "best": 86780,
+          "mode": "plain"
+        }
+      ],
+      "per_field_best": 1093644
+    }
+  ]
+}

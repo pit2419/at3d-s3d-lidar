@@ -1,0 +1,32 @@
+{
+  "SHUFFLE/ZSTD/3": {
+    "raw_bytes": 113016832,
+    "packed_bytes": 42222813,
+    "ratio": 2.6766769897590668,
+    "encode_seconds": 0.8626898000038636,
+    "decode_seconds": 0.15828889999102103,
+    "encode_mb_s": 124.93627489222348,
+    "decode_mb_s": 680.9147704362966,
+    "all_lossless": true
+  },
+  "SHUFFLE/ZSTD/9": {
+    "raw_bytes": 113016832,
+    "packed_bytes": 40111019,
+    "ratio": 2.8176006199194292,
+    "encode_seconds": 23.076742200002627,
+    "decode_seconds": 0.12270729999363539,
+    "encode_mb_s": 4.670557441162026,
+    "decode_mb_s": 878.3605376826841,
+    "all_lossless": true
+  },
+  "BITSHUFFLE/ZSTD/9": {
+    "raw_bytes": 113016832,
+    "packed_bytes": 41647228,
+    "ratio": 2.713669971024242,
+    "encode_seconds": 12.518363600007433,
+    "decode_seconds": 0.10751299999537878,
+    "encode_mb_s": 8.609851370664453,
+    "decode_mb_s": 1002.4950471536721,
+    "all_lossless": true
+  }
+}

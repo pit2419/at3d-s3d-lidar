@@ -1,0 +1,59 @@
+{
+  "profiles": {
+    "fast": {
+      "raw_bytes": 113016832,
+      "packed_bytes": 42223173,
+      "encode_seconds": 0.8734658000030322,
+      "decode_seconds": 0.21862959999998566,
+      "encode_mb_s": 123.39492857032965,
+      "decode_mb_s": 492.9856250023193,
+      "lossless": true
+    },
+    "balanced": {
+      "raw_bytes": 113016832,
+      "packed_bytes": 42160403,
+      "encode_seconds": 1.309975399992254,
+      "decode_seconds": 0.2156981000007363,
+      "encode_mb_s": 82.27730841406435,
+      "decode_mb_s": 499.68567177750793,
+      "lossless": true
+    },
+    "archive": {
+      "raw_bytes": 113016832,
+      "packed_bytes": 37180580,
+      "encode_seconds": 30.092254700008198,
+      "decode_seconds": 2.390546799993899,
+      "encode_mb_s": 3.581694062956693,
+      "decode_mb_s": 45.08644214799521,
+      "lossless": true,
+      "archive_preset": 5
+    },
+    "archive_max": {
+      "raw_bytes": 113016832,
+      "packed_bytes": 36431932,
+      "encode_seconds": 163.99501080000482,
+      "decode_seconds": 1.9074571000001015,
+      "lossless": true,
+      "encode_mb_s": 0.6572227379004925,
+      "decode_mb_s": 56.50520265960071
+    }
+  },
+  "archive_preset_options": {
+    "1": {
+      "packed_bytes": 39707396,
+      "encode_seconds": 7.2
+    },
+    "3": {
+      "packed_bytes": 39360929,
+      "encode_seconds": 16.181
+    },
+    "5": {
+      "packed_bytes": 37180580,
+      "encode_seconds": 30.258
+    },
+    "9": {
+      "packed_bytes": 36941159,
+      "encode_seconds": 35.402
+    }
+  }
+}

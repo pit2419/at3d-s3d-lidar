@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "brain",
+    "raw_bytes": 1310720,
+    "plain_bytes": 255060,
+    "s3d_bytes": 255100,
+    "ratio": 5.138063504508036,
+    "transform": "NONE",
+    "codec": "lzma",
+    "encode_seconds": 3.773364099999526,
+    "decode_seconds": 0.014956099999835715,
+    "lossless": true
+  }
+]

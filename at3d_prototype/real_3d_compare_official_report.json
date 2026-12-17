@@ -1,0 +1,111 @@
+{
+  "large_volumes": [
+    {
+      "name": "brain",
+      "category": "medical",
+      "raw_bytes": 1310720,
+      "s3d_bytes": 255100,
+      "s3d_transform": "NONE",
+      "zstd3_bytes": 351821,
+      "zstd19_bytes": 275363,
+      "7zip_bytes": 254881,
+      "s3d_vs_best_standard_pct": 0.08592245008454925
+    },
+    {
+      "name": "sub-04_inplaneT2",
+      "category": "medical",
+      "raw_bytes": 1081344,
+      "s3d_bytes": 495084,
+      "s3d_transform": "BYTE_SHUFFLE",
+      "zstd3_bytes": 657861,
+      "zstd19_bytes": 609094,
+      "7zip_bytes": 548809,
+      "s3d_vs_best_standard_pct": -9.789380276198095
+    },
+    {
+      "name": "sub-04_T1w",
+      "category": "medical",
+      "raw_bytes": 23592960,
+      "s3d_bytes": 4339548,
+      "s3d_transform": "NONE",
+      "zstd3_bytes": 6173623,
+      "zstd19_bytes": 5012477,
+      "7zip_bytes": 4327858,
+      "s3d_vs_best_standard_pct": 0.27011052580745487
+    },
+    {
+      "name": "sub-control17_T1w",
+      "category": "medical",
+      "raw_bytes": 46137344,
+      "s3d_bytes": 7904232,
+      "s3d_transform": "NONE",
+      "zstd3_bytes": 12008329,
+      "zstd19_bytes": 8932400,
+      "7zip_bytes": 7864639,
+      "s3d_vs_best_standard_pct": 0.5034306088302336
+    },
+    {
+      "name": "cells3d_ch0",
+      "category": "microscopy",
+      "raw_bytes": 7864320,
+      "s3d_bytes": 5201212,
+      "s3d_transform": "BYTE_SHUFFLE",
+      "zstd3_bytes": 6377015,
+      "zstd19_bytes": 5744698,
+      "7zip_bytes": 5334512,
+      "s3d_vs_best_standard_pct": -2.4988227601700026
+    },
+    {
+      "name": "cells3d_ch1",
+      "category": "microscopy",
+      "raw_bytes": 7864320,
+      "s3d_bytes": 3883308,
+      "s3d_transform": "NONE",
+      "zstd3_bytes": 5732184,
+      "zstd19_bytes": 4156441,
+      "7zip_bytes": 3882665,
+      "s3d_vs_best_standard_pct": 0.016560790075888596
+    },
+    {
+      "name": "kidney_ch0",
+      "category": "microscopy",
+      "raw_bytes": 8388608,
+      "s3d_bytes": 4860628,
+      "s3d_transform": "BYTE_SHUFFLE",
+      "zstd3_bytes": 6022128,
+      "zstd19_bytes": 5762192,
+      "7zip_bytes": 5135532,
+      "s3d_vs_best_standard_pct": -5.352979983378548
+    },
+    {
+      "name": "kidney_ch1",
+      "category": "microscopy",
+      "raw_bytes": 8388608,
+      "s3d_bytes": 4602156,
+      "s3d_transform": "BYTE_SHUFFLE",
+      "zstd3_bytes": 5723554,
+      "zstd19_bytes": 5441125,
+      "7zip_bytes": 4882023,
+      "s3d_vs_best_standard_pct": -5.732603062296102
+    },
+    {
+      "name": "kidney_ch2",
+      "category": "microscopy",
+      "raw_bytes": 8388608,
+      "s3d_bytes": 4890664,
+      "s3d_transform": "BYTE_SHUFFLE",
+      "zstd3_bytes": 6035141,
+      "zstd19_bytes": 5668475,
+      "7zip_bytes": 5186616,
+      "s3d_vs_best_standard_pct": -5.706071164705465
+    }
+  ],
+  "modelnet32": {
+    "objects": 128,
+    "s3d_bytes": 32833,
+    "zstd3_per_object_sum": 66527,
+    "zstd19_per_object_sum": 27581,
+    "7zip_solid_bytes": 26074,
+    "plain_sum": 39809
+  }
+}

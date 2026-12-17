@@ -1,0 +1,145 @@
+{
+  "summary": {
+    "files": 14,
+    "totals": {
+      "raw_bytes": 6817824,
+      "aos_best": 4129932,
+      "soa_best": 3815536,
+      "soa_xor_best": 3820048,
+      "per_field_best": 3704644,
+      "aos_best_saving_pct": 39.424484996972645,
+      "soa_best_saving_pct": 44.03586833570359,
+      "per_field_saving_pct": 45.6623696944949
+    },
+    "per_field_vs_aos_pct": 10.297699816849285,
+    "per_field_vs_soa_pct": 2.906328232783022
+  },
+  "rows": [
+    {
+      "file": "ouster_0000.bin",
+      "points": 24488,
+      "raw_bytes": 391808,
+      "aos_best": 237272,
+      "soa_best": 219184,
+      "soa_xor_best": 227268,
+      "per_field_best": 216904
+    },
+    {
+      "file": "ouster_0012.bin",
+      "points": 32512,
+      "raw_bytes": 520192,
+      "aos_best": 315128,
+      "soa_best": 289276,
+      "soa_xor_best": 291248,
+      "per_field_best": 282440
+    },
+    {
+      "file": "ouster_0024.bin",
+      "points": 32523,
+      "raw_bytes": 520368,
+      "aos_best": 315680,
+      "soa_best": 290908,
+      "soa_xor_best": 291404,
+      "per_field_best": 283264
+    },
+    {
+      "file": "ouster_0036.bin",
+      "points": 32532,
+      "raw_bytes": 520512,
+      "aos_best": 314748,
+      "soa_best": 290992,
+      "soa_xor_best": 291140,
+      "per_field_best": 282624
+    },
+    {
+      "file": "ouster_0048.bin",
+      "points": 32534,
+      "raw_bytes": 520544,
+      "aos_best": 315608,
+      "soa_best": 292136,
+      "soa_xor_best": 291208,
+      "per_field_best": 283028
+    },
+    {
+      "file": "ouster_0060.bin",
+      "points": 32521,
+      "raw_bytes": 520336,
+      "aos_best": 315616,
+      "soa_best": 292780,
+      "soa_xor_best": 291032,
+      "per_field_best": 282808
+    },
+    {
+      "file": "ouster_0072.bin",
+      "points": 32525,
+      "raw_bytes": 520400,
+      "aos_best": 315076,
+      "soa_best": 291744,
+      "soa_xor_best": 291280,
+      "per_field_best": 282984
+    },
+    {
+      "file": "ouster_0084.bin",
+      "points": 32505,
+      "raw_bytes": 520080,
+      "aos_best": 314768,
+      "soa_best": 290160,
+      "soa_xor_best": 290800,
+      "per_field_best": 282504
+    },
+    {
+      "file": "ouster_0096.bin",
+      "points": 32514,
+      "raw_bytes": 520224,
+      "aos_best": 315356,
+      "soa_best": 292832,
+      "soa_xor_best": 291200,
+      "per_field_best": 282860
+    },
+    {
+      "file": "ouster_0108.bin",
+      "points": 32338,
+      "raw_bytes": 517408,
+      "aos_best": 314764,
+      "soa_best": 291500,
+      "soa_xor_best": 289772,
+      "per_field_best": 282316
+    },
+    {
+      "file": "ouster_0120.bin",
+      "points": 32382,
+      "raw_bytes": 518112,
+      "aos_best": 312944,
+      "soa_best": 286844,
+      "soa_xor_best": 288168,
+      "per_field_best": 279652
+    },
+    {
+      "file": "ouster_0132.bin",
+      "points": 32382,
+      "raw_bytes": 518112,
+      "aos_best": 311800,
+      "soa_best": 290240,
+      "soa_xor_best": 288048,
+      "per_field_best": 277348
+    },
+    {
+      "file": "ouster_0144.bin",
+      "points": 32255,
+      "raw_bytes": 516080,
+      "aos_best": 312084,
+      "soa_best": 287384,
+      "soa_xor_best": 288032,
+      "per_field_best": 278664
+    },
+    {
+      "file": "ouster_0146.bin",
+      "points": 12103,
+      "raw_bytes": 193648,
+      "aos_best": 119088,
+      "soa_best": 109556,
+      "soa_xor_best": 109448,
+      "per_field_best": 107248
+    }
+  ]
+}

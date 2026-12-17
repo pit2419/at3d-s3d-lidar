@@ -1,0 +1,38 @@
+name: s3d-cross-platform
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-14]
+        python-version: ["3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy zstandard lz4 blosc2 h5py zarr numcodecs numba blake3 psutil
+      - name: Environment report
+        run: python at3d_prototype/platform_check.py
+      - name: Core tests
+        run: |
+          python at3d_prototype/test_at3d.py
+          python at3d_prototype/test_structured.py
+          python at3d_prototype/test_dedup.py
+          python at3d_prototype/test_lidar_engine.py
+          python at3d_prototype/test_reliability.py
+          python at3d_prototype/test_integration.py
+          python at3d_prototype/test_fuzz.py
+          python at3d_prototype/test_endianness.py
+          python at3d_prototype/test_public_api.py
+          python at3d_prototype/test_hdf5_filter.py

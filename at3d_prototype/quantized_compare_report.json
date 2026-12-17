@@ -1,0 +1,1469 @@
+{
+  "summary": {
+    "frames": 52,
+    "raw_bytes": 102250400,
+    "ours_quantized_bytes": 23801664,
+    "gpcc_quantized_bytes": 29824548,
+    "ours_vs_gpcc_pct": -20.19438484030001,
+    "seconds": 90.83831400000054,
+    "quantization": "1 mm integer XYZ + uint16 reflectance; both methods must be lossless on this quantized representation"
+  },
+  "frames": [
+    {
+      "file": "kitti_odometry_00_000000.bin",
+      "raw_bytes": 1994688,
+      "ours_quantized_bytes": 448741,
+      "gpcc_quantized_bytes": 579840,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 142528
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 142512
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 86064
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77560
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_001135.bin",
+      "raw_bytes": 1983984,
+      "ours_quantized_bytes": 457649,
+      "gpcc_quantized_bytes": 583644,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 143036
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144768
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 90064
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 79704
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_002270.bin",
+      "raw_bytes": 1980288,
+      "ours_quantized_bytes": 441901,
+      "gpcc_quantized_bytes": 576284,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 140112
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 140820
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 86604
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 74288
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_003405.bin",
+      "raw_bytes": 1967296,
+      "ours_quantized_bytes": 443869,
+      "gpcc_quantized_bytes": 566260,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 140160
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 138308
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 88388
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 76936
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_00_004540.bin",
+      "raw_bytes": 1934064,
+      "ours_quantized_bytes": 417349,
+      "gpcc_quantized_bytes": 544174,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 134864
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 132092
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 80848
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 69468
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_01_000000.bin",
+      "raw_bytes": 1965264,
+      "ours_quantized_bytes": 466741,
+      "gpcc_quantized_bytes": 581006,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 145792
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 151784
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 96520
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 72568
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_01_000275.bin",
+      "raw_bytes": 1448416,
+      "ours_quantized_bytes": 327497,
+      "gpcc_quantized_bytes": 406749,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 105224
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 103152
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 70804
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 48240
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_01_000550.bin",
+      "raw_bytes": 1580064,
+      "ours_quantized_bytes": 350665,
+      "gpcc_quantized_bytes": 453177,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 110576
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 110528
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 74464
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 55020
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_000000.bin",
+      "raw_bytes": 1994384,
+      "ours_quantized_bytes": 472625,
+      "gpcc_quantized_bytes": 588598,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149008
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 151620
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 95660
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 76260
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_001165.bin",
+      "raw_bytes": 2033424,
+      "ours_quantized_bytes": 463457,
+      "gpcc_quantized_bytes": 595438,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 147104
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 143792
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 88780
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 83704
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_002330.bin",
+      "raw_bytes": 2031344,
+      "ours_quantized_bytes": 491617,
+      "gpcc_quantized_bytes": 598843,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 153772
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 153796
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 99608
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 84364
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_003495.bin",
+      "raw_bytes": 2053264,
+      "ours_quantized_bytes": 465009,
+      "gpcc_quantized_bytes": 593491,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 143676
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146412
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 88884
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 85960
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_02_004660.bin",
+      "raw_bytes": 2020928,
+      "ours_quantized_bytes": 411069,
+      "gpcc_quantized_bytes": 549508,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 0,
+          "bytes": 133000
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 127160
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 77936
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 72896
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000200.bin",
+      "raw_bytes": 1991120,
+      "ours_quantized_bytes": 470557,
+      "gpcc_quantized_bytes": 585730,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 145496
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149300
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 95568
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 80116
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000400.bin",
+      "raw_bytes": 1972016,
+      "ours_quantized_bytes": 466657,
+      "gpcc_quantized_bytes": 578699,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144612
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 147500
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 96668
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77800
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000600.bin",
+      "raw_bytes": 1989072,
+      "ours_quantized_bytes": 489909,
+      "gpcc_quantized_bytes": 592963,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149824
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 153952
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 104748
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81308
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_03_000800.bin",
+      "raw_bytes": 1972560,
+      "ours_quantized_bytes": 463577,
+      "gpcc_quantized_bytes": 585188,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 147916
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144632
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 93188
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77764
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000000.bin",
+      "raw_bytes": 1987696,
+      "ours_quantized_bytes": 453421,
+      "gpcc_quantized_bytes": 580316,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144304
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 145236
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 89096
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 74708
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000068.bin",
+      "raw_bytes": 2019312,
+      "ours_quantized_bytes": 475413,
+      "gpcc_quantized_bytes": 599199,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149900
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146036
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 95096
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 84304
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000135.bin",
+      "raw_bytes": 2005296,
+      "ours_quantized_bytes": 474457,
+      "gpcc_quantized_bytes": 586714,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149784
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146212
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 96432
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81952
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000202.bin",
+      "raw_bytes": 2012224,
+      "ours_quantized_bytes": 504561,
+      "gpcc_quantized_bytes": 608259,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 155952
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 157632
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 105688
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 85212
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_04_000270.bin",
+      "raw_bytes": 1962816,
+      "ours_quantized_bytes": 499861,
+      "gpcc_quantized_bytes": 591667,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 154572
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 156588
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 106312
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 82312
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_000000.bin",
+      "raw_bytes": 2031296,
+      "ours_quantized_bytes": 458753,
+      "gpcc_quantized_bytes": 595007,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144468
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 145020
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 88984
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 80204
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_000690.bin",
+      "raw_bytes": 2018608,
+      "ours_quantized_bytes": 458429,
+      "gpcc_quantized_bytes": 582646,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 145588
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 140340
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 90984
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81440
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_001380.bin",
+      "raw_bytes": 1888464,
+      "ours_quantized_bytes": 458957,
+      "gpcc_quantized_bytes": 543419,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 143076
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 143088
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 96816
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 75900
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_002070.bin",
+      "raw_bytes": 2008608,
+      "ours_quantized_bytes": 481509,
+      "gpcc_quantized_bytes": 592545,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 148340
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 153020
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 98160
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81912
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_05_002760.bin",
+      "raw_bytes": 1943856,
+      "ours_quantized_bytes": 448105,
+      "gpcc_quantized_bytes": 561228,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 140616
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 141224
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 89104
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77084
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000000.bin",
+      "raw_bytes": 1968320,
+      "ours_quantized_bytes": 469501,
+      "gpcc_quantized_bytes": 583203,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 148484
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 147328
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 96136
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77476
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000275.bin",
+      "raw_bytes": 1961360,
+      "ours_quantized_bytes": 463229,
+      "gpcc_quantized_bytes": 575956,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146420
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144568
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 94276
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77888
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000550.bin",
+      "raw_bytes": 1913008,
+      "ours_quantized_bytes": 470393,
+      "gpcc_quantized_bytes": 566801,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 147052
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 148600
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 97220
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77444
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_000825.bin",
+      "raw_bytes": 1983344,
+      "ours_quantized_bytes": 474257,
+      "gpcc_quantized_bytes": 592229,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149508
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 147912
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 97096
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 79664
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_06_001100.bin",
+      "raw_bytes": 1954224,
+      "ours_quantized_bytes": 446341,
+      "gpcc_quantized_bytes": 574905,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 143828
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 139588
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 87996
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 74852
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000000.bin",
+      "raw_bytes": 1962016,
+      "ours_quantized_bytes": 431229,
+      "gpcc_quantized_bytes": 555183,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 137192
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 136352
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 83680
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 73928
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000275.bin",
+      "raw_bytes": 2011808,
+      "ours_quantized_bytes": 444533,
+      "gpcc_quantized_bytes": 570536,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 139292
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 138640
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 86120
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 80404
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000550.bin",
+      "raw_bytes": 2021488,
+      "ours_quantized_bytes": 472109,
+      "gpcc_quantized_bytes": 587440,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146220
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 150660
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 95224
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 79928
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_000825.bin",
+      "raw_bytes": 1890752,
+      "ours_quantized_bytes": 397765,
+      "gpcc_quantized_bytes": 521694,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 128096
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 124136
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 75584
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 69872
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_07_001100.bin",
+      "raw_bytes": 1855712,
+      "ours_quantized_bytes": 428881,
+      "gpcc_quantized_bytes": 535967,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 134048
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 135372
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 86204
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 73180
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_000000.bin",
+      "raw_bytes": 1974224,
+      "ours_quantized_bytes": 480465,
+      "gpcc_quantized_bytes": 592933,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149168
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 150892
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 99896
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 80432
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_001018.bin",
+      "raw_bytes": 2027824,
+      "ours_quantized_bytes": 489717,
+      "gpcc_quantized_bytes": 607222,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 151772
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 156300
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 100900
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 80668
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_002035.bin",
+      "raw_bytes": 1992544,
+      "ours_quantized_bytes": 488417,
+      "gpcc_quantized_bytes": 581797,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 152140
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 150032
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 102000
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 84168
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_003052.bin",
+      "raw_bytes": 1991344,
+      "ours_quantized_bytes": 484173,
+      "gpcc_quantized_bytes": 596632,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 149396
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 151848
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 98592
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 84260
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_08_004070.bin",
+      "raw_bytes": 1957536,
+      "ours_quantized_bytes": 437921,
+      "gpcc_quantized_bytes": 566291,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 139348
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 138772
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 83928
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 75796
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_000000.bin",
+      "raw_bytes": 2031952,
+      "ours_quantized_bytes": 489457,
+      "gpcc_quantized_bytes": 605125,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 151960
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 156504
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 99460
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81456
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_000398.bin",
+      "raw_bytes": 2003952,
+      "ours_quantized_bytes": 483737,
+      "gpcc_quantized_bytes": 593954,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 148652
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 153264
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 99456
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 82288
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_000795.bin",
+      "raw_bytes": 1965392,
+      "ours_quantized_bytes": 449913,
+      "gpcc_quantized_bytes": 566699,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 141500
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 140336
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 88784
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 79216
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_001192.bin",
+      "raw_bytes": 1894912,
+      "ours_quantized_bytes": 409177,
+      "gpcc_quantized_bytes": 527828,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 132388
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 129024
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 79616
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 68072
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_09_001590.bin",
+      "raw_bytes": 2020960,
+      "ours_quantized_bytes": 486193,
+      "gpcc_quantized_bytes": 601009,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 152020
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 154852
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 97736
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81508
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000000.bin",
+      "raw_bytes": 1938944,
+      "ours_quantized_bytes": 486401,
+      "gpcc_quantized_bytes": 593126,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 151508
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 153368
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 104780
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 76668
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000300.bin",
+      "raw_bytes": 1993328,
+      "ours_quantized_bytes": 482693,
+      "gpcc_quantized_bytes": 579263,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 148956
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 150808
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 100372
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 82480
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000600.bin",
+      "raw_bytes": 2047840,
+      "ours_quantized_bytes": 440049,
+      "gpcc_quantized_bytes": 575817,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 138908
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 138452
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 85192
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 77420
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_000900.bin",
+      "raw_bytes": 2052944,
+      "ours_quantized_bytes": 467037,
+      "gpcc_quantized_bytes": 584902,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146676
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 146488
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 92160
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 81636
+        }
+      ]
+    },
+    {
+      "file": "kitti_odometry_10_001200.bin",
+      "raw_bytes": 2044320,
+      "ours_quantized_bytes": 465721,
+      "gpcc_quantized_bytes": 587444,
+      "fields": [
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144244
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 144328
+        },
+        {
+          "width": 4,
+          "transform": 1,
+          "bytes": 91308
+        },
+        {
+          "width": 2,
+          "transform": 0,
+          "bytes": 85764
+        }
+      ]
+    }
+  ]
+}

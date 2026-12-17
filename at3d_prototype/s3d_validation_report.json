@@ -1,0 +1,409 @@
+{
+  "heldout": [
+    {
+      "name": "anatomical.nii",
+      "shape": [
+        41,
+        25,
+        33
+      ],
+      "dtype": "int16",
+      "raw_bytes": 67650,
+      "fast": {
+        "bytes": 56255,
+        "seconds": 0.0007525999972131103,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "balanced": {
+        "bytes": 56255,
+        "seconds": 0.0010913999976764899,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "archive": {
+        "bytes": 54914,
+        "seconds": 0.060396000000764616,
+        "lossless": true,
+        "transform": "BYTE_SHUFFLE",
+        "codec": "7z_lzma2"
+      },
+      "archive_max": {
+        "bytes": 54384,
+        "seconds": 0.09670039999764413,
+        "lossless": true,
+        "transform": "BYTE_SHUFFLE",
+        "codec": "lzma"
+      }
+    },
+    {
+      "name": "example4d.nii.gz",
+      "shape": [
+        96,
+        24,
+        128
+      ],
+      "dtype": "int16",
+      "raw_bytes": 589824,
+      "fast": {
+        "bytes": 135807,
+        "seconds": 0.003262999998696614,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "balanced": {
+        "bytes": 135807,
+        "seconds": 0.0065591000020504,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "archive": {
+        "bytes": 126962,
+        "seconds": 0.09960409999985131,
+        "lossless": true,
+        "transform": "BYTE_SHUFFLE",
+        "codec": "7z_lzma2"
+      },
+      "archive_max": {
+        "bytes": 126840,
+        "seconds": 0.4093498999973235,
+        "lossless": true,
+        "transform": "BYTE_SHUFFLE",
+        "codec": "lzma"
+      }
+    },
+    {
+      "name": "reoriented_anat_moved.nii",
+      "shape": [
+        26,
+        22,
+        21
+      ],
+      "dtype": "float32",
+      "raw_bytes": 48048,
+      "fast": {
+        "bytes": 14553,
+        "seconds": 0.000753100001020357,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "balanced": {
+        "bytes": 14553,
+        "seconds": 0.0011112000029243063,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "archive": {
+        "bytes": 13364,
+        "seconds": 0.040220299997599795,
+        "lossless": true,
+        "transform": "SPARSE",
+        "codec": "7z_lzma2"
+      },
+      "archive_max": {
+        "bytes": 13320,
+        "seconds": 0.04632800000035786,
+        "lossless": true,
+        "transform": "SPARSE",
+        "codec": "lzma"
+      }
+    },
+    {
+      "name": "resampled_anat_moved.nii",
+      "shape": [
+        21,
+        3,
+        17
+      ],
+      "dtype": "float32",
+      "raw_bytes": 4284,
+      "fast": {
+        "bytes": 3372,
+        "seconds": 0.00038859999767737463,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "balanced": {
+        "bytes": 3372,
+        "seconds": 0.00028670000028796494,
+        "lossless": true,
+        "transform": "NONE",
+        "codec": "blosc2"
+      },
+      "archive": {
+        "bytes": 3324,
+        "seconds": 0.03709230000094976,
+        "lossless": true,
+        "transform": "BYTE_SHUFFLE",
+        "codec": "7z_lzma2"
+      },
+      "archive_max": {
+        "bytes": 3252,
+        "seconds": 0.01849439999932656,
+        "lossless": true,
+        "transform": "BYTE_SHUFFLE",
+        "codec": "lzma"
+      }
+    }
+  ],
+  "ablation_zstd3": [
+    {
+      "name": "brain",
+      "raw_bytes": 1310720,
+      "NONE": {
+        "bytes": 351861,
+        "lossless": true,
+        "seconds": 0.018338800000492483
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 384785,
+        "lossless": true,
+        "seconds": 0.016636899999866728
+      },
+      "BITSHUFFLE": {
+        "bytes": 530771,
+        "lossless": true,
+        "seconds": 0.05782989999715937
+      },
+      "LORENZO_3D": {
+        "bytes": 723381,
+        "lossless": true,
+        "seconds": 0.9761985999975877
+      },
+      "SPARSE": {
+        "bytes": 354633,
+        "lossless": true,
+        "seconds": 0.4293613000008918
+      }
+    },
+    {
+      "name": "sub-04_inplaneT2",
+      "raw_bytes": 1081344,
+      "NONE": {
+        "bytes": 657901,
+        "lossless": true,
+        "seconds": 0.015314200001739664
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 544817,
+        "lossless": true,
+        "seconds": 0.00962210000216146
+      },
+      "BITSHUFFLE": {
+        "bytes": 526081,
+        "lossless": true,
+        "seconds": 0.04486859999815351
+      },
+      "LORENZO_3D": {
+        "bytes": 750788,
+        "lossless": true,
+        "seconds": 0.05336429999806569
+      },
+      "SPARSE": {
+        "bytes": 659881,
+        "lossless": true,
+        "seconds": 0.33759310000095866
+      }
+    },
+    {
+      "name": "sub-04_T1w",
+      "raw_bytes": 23592960,
+      "NONE": {
+        "bytes": 6173663,
+        "lossless": true,
+        "seconds": 0.3155321999984153
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 5193942,
+        "lossless": true,
+        "seconds": 0.22700540000005276
+      },
+      "BITSHUFFLE": {
+        "bytes": 5006821,
+        "lossless": true,
+        "seconds": 1.0941457000008086
+      },
+      "SPARSE": {
+        "bytes": 6081631,
+        "lossless": true,
+        "seconds": 3.3681450999974913
+      }
+    },
+    {
+      "name": "sub-control17_T1w",
+      "raw_bytes": 46137344,
+      "NONE": {
+        "bytes": 12008369,
+        "lossless": true,
+        "seconds": 0.4223915999973542
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 9748465,
+        "lossless": true,
+        "seconds": 0.43470089999755146
+      },
+      "BITSHUFFLE": {
+        "bytes": 9587360,
+        "lossless": true,
+        "seconds": 2.0935403000003134
+      },
+      "SPARSE": {
+        "bytes": 11931222,
+        "lossless": true,
+        "seconds": 6.548003899999458
+      }
+    },
+    {
+      "name": "cells3d_ch0",
+      "raw_bytes": 7864320,
+      "NONE": {
+        "bytes": 6377055,
+        "lossless": true,
+        "seconds": 0.10246779999943101
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 5446084,
+        "lossless": true,
+        "seconds": 0.08763919999910286
+      },
+      "BITSHUFFLE": {
+        "bytes": 5644243,
+        "lossless": true,
+        "seconds": 0.35164269999950193
+      },
+      "LORENZO_3D": {
+        "bytes": 7238063,
+        "lossless": true,
+        "seconds": 0.42368099999657716
+      },
+      "SPARSE": {
+        "bytes": 6368077,
+        "lossless": true,
+        "seconds": 2.50667120000071
+      }
+    },
+    {
+      "name": "cells3d_ch1",
+      "raw_bytes": 7864320,
+      "NONE": {
+        "bytes": 5732224,
+        "lossless": true,
+        "seconds": 0.12265599999955157
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 5635635,
+        "lossless": true,
+        "seconds": 0.10749530000248342
+      },
+      "BITSHUFFLE": {
+        "bytes": 6501619,
+        "lossless": true,
+        "seconds": 0.3231216999993194
+      },
+      "LORENZO_3D": {
+        "bytes": 7365521,
+        "lossless": true,
+        "seconds": 0.4499099999993632
+      },
+      "SPARSE": {
+        "bytes": 5731938,
+        "lossless": true,
+        "seconds": 2.535896800000046
+      }
+    },
+    {
+      "name": "kidney_ch0",
+      "raw_bytes": 8388608,
+      "NONE": {
+        "bytes": 6022168,
+        "lossless": true,
+        "seconds": 0.13104219999877387
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 5174314,
+        "lossless": true,
+        "seconds": 0.07628140000088024
+      },
+      "BITSHUFFLE": {
+        "bytes": 5096162,
+        "lossless": true,
+        "seconds": 0.370550200001162
+      },
+      "LORENZO_3D": {
+        "bytes": 6556315,
+        "lossless": true,
+        "seconds": 0.4105775999996695
+      },
+      "SPARSE": {
+        "bytes": 6020988,
+        "lossless": true,
+        "seconds": 2.7221778000021004
+      }
+    },
+    {
+      "name": "kidney_ch1",
+      "raw_bytes": 8388608,
+      "NONE": {
+        "bytes": 5723594,
+        "lossless": true,
+        "seconds": 0.13251730000047246
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 4996231,
+        "lossless": true,
+        "seconds": 0.08941820000109146
+      },
+      "BITSHUFFLE": {
+        "bytes": 4883802,
+        "lossless": true,
+        "seconds": 0.36171189999731723
+      },
+      "LORENZO_3D": {
+        "bytes": 6261833,
+        "lossless": true,
+        "seconds": 0.43788000000131433
+      },
+      "SPARSE": {
+        "bytes": 5723047,
+        "lossless": true,
+        "seconds": 2.6944087999982003
+      }
+    },
+    {
+      "name": "kidney_ch2",
+      "raw_bytes": 8388608,
+      "NONE": {
+        "bytes": 6035181,
+        "lossless": true,
+        "seconds": 0.12972799999988638
+      },
+      "BYTE_SHUFFLE": {
+        "bytes": 5278294,
+        "lossless": true,
+        "seconds": 0.11100260000239359
+      },
+      "BITSHUFFLE": {
+        "bytes": 5174256,
+        "lossless": true,
+        "seconds": 0.36039489999893703
+      },
+      "LORENZO_3D": {
+        "bytes": 6469392,
+        "lossless": true,
+        "seconds": 0.46010409999871626
+      },
+      "SPARSE": {
+        "bytes": 6035642,
+        "lossless": true,
+        "seconds": 2.721977999997762
+      }
+    }
+  ]
+}

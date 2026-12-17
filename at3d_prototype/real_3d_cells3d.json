@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "cells3d_ch0",
+    "raw_bytes": 7864320,
+    "plain_bytes": 5334524,
+    "s3d_bytes": 5201212,
+    "ratio": 1.5120168145424566,
+    "transform": "BYTE_SHUFFLE",
+    "codec": "lzma",
+    "encode_seconds": 30.984879499999806,
+    "decode_seconds": 0.1262389000003168,
+    "lossless": true
+  },
+  {
+    "dataset": "cells3d_ch1",
+    "raw_bytes": 7864320,
+    "plain_bytes": 3883268,
+    "s3d_bytes": 3883308,
+    "ratio": 2.0251599924600368,
+    "transform": "NONE",
+    "codec": "lzma",
+    "encode_seconds": 33.216706299999714,
+    "decode_seconds": 0.18366810000043188,
+    "lossless": true
+  }
+]

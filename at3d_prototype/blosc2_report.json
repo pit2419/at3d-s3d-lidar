@@ -1,0 +1,74 @@
+[
+  {
+    "name": "brain",
+    "raw_bytes": 1310720,
+    "blosc2_bytes": 282181,
+    "blosc2_combo": "NOFILTER/ZSTD/9",
+    "s3d_bytes": 255100,
+    "blosc2_vs_s3d_pct": 10.615836926695414
+  },
+  {
+    "name": "sub-04_inplaneT2",
+    "raw_bytes": 1081344,
+    "blosc2_bytes": 519006,
+    "blosc2_combo": "BITSHUFFLE/ZSTD/9",
+    "s3d_bytes": 495084,
+    "blosc2_vs_s3d_pct": 4.831907312698451
+  },
+  {
+    "name": "sub-04_T1w",
+    "raw_bytes": 23592960,
+    "blosc2_bytes": 4788059,
+    "blosc2_combo": "BITSHUFFLE/ZSTD/9",
+    "s3d_bytes": 4339548,
+    "blosc2_vs_s3d_pct": 10.33543124767833
+  },
+  {
+    "name": "sub-control17_T1w",
+    "raw_bytes": 46137344,
+    "blosc2_bytes": 8673004,
+    "blosc2_combo": "SHUFFLE/ZSTD/9",
+    "s3d_bytes": 7904232,
+    "blosc2_vs_s3d_pct": 9.726080914629025
+  },
+  {
+    "name": "cells3d_ch0",
+    "raw_bytes": 7864320,
+    "blosc2_bytes": 5265724,
+    "blosc2_combo": "SHUFFLE/ZSTD/9",
+    "s3d_bytes": 5201212,
+    "blosc2_vs_s3d_pct": 1.240326293179359
+  },
+  {
+    "name": "cells3d_ch1",
+    "raw_bytes": 7864320,
+    "blosc2_bytes": 4322453,
+    "blosc2_combo": "NOFILTER/ZSTD/9",
+    "s3d_bytes": 3883308,
+    "blosc2_vs_s3d_pct": 11.308528707998438
+  },
+  {
+    "name": "kidney_ch0",
+    "raw_bytes": 8388608,
+    "blosc2_bytes": 4990390,
+    "blosc2_combo": "SHUFFLE/ZSTD/9",
+    "s3d_bytes": 4860628,
+    "blosc2_vs_s3d_pct": 2.6696550322304033
+  },
+  {
+    "name": "kidney_ch1",
+    "raw_bytes": 8388608,
+    "blosc2_bytes": 4802501,
+    "blosc2_combo": "BITSHUFFLE/ZSTD/9",
+    "s3d_bytes": 4602156,
+    "blosc2_vs_s3d_pct": 4.353285720866481
+  },
+  {
+    "name": "kidney_ch2",
+    "raw_bytes": 8388608,
+    "blosc2_bytes": 5078309,
+    "blosc2_combo": "SHUFFLE/ZSTD/9",
+    "s3d_bytes": 4890664,
+    "blosc2_vs_s3d_pct": 3.8368000745910984
+  }
+]

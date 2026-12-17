@@ -1,0 +1,74 @@
+[
+  {
+    "dataset": "brain",
+    "raw_bytes": 1310720,
+    "plain_bytes": 255060,
+    "s3d_bytes": 255100,
+    "ratio": 5.138063504508036,
+    "transform": "NONE",
+    "codec": "lzma",
+    "encode_seconds": 3.773364099999526,
+    "decode_seconds": 0.014956099999835715,
+    "lossless": true
+  },
+  {
+    "dataset": "cells3d_ch0",
+    "raw_bytes": 7864320,
+    "plain_bytes": 5334524,
+    "s3d_bytes": 5201212,
+    "ratio": 1.5120168145424566,
+    "transform": "BYTE_SHUFFLE",
+    "codec": "lzma",
+    "encode_seconds": 30.984879499999806,
+    "decode_seconds": 0.1262389000003168,
+    "lossless": true
+  },
+  {
+    "dataset": "cells3d_ch1",
+    "raw_bytes": 7864320,
+    "plain_bytes": 3883268,
+    "s3d_bytes": 3883308,
+    "ratio": 2.0251599924600368,
+    "transform": "NONE",
+    "codec": "lzma",
+    "encode_seconds": 33.216706299999714,
+    "decode_seconds": 0.18366810000043188,
+    "lossless": true
+  },
+  {
+    "dataset": "kidney_ch0",
+    "raw_bytes": 8388608,
+    "plain_bytes": 5127180,
+    "s3d_bytes": 4860628,
+    "ratio": 1.7258280205767649,
+    "transform": "BYTE_SHUFFLE",
+    "codec": "lzma",
+    "encode_seconds": 31.037882500000705,
+    "decode_seconds": 0.21391829999993206,
+    "lossless": true
+  },
+  {
+    "dataset": "kidney_ch1",
+    "raw_bytes": 8388608,
+    "plain_bytes": 4872816,
+    "s3d_bytes": 4602156,
+    "ratio": 1.822756116915637,
+    "transform": "BYTE_SHUFFLE",
+    "codec": "lzma",
+    "encode_seconds": 31.19201360000079,
+    "decode_seconds": 0.27293159999862837,
+    "lossless": true
+  },
+  {
+    "dataset": "kidney_ch2",
+    "raw_bytes": 8388608,
+    "plain_bytes": 5174112,
+    "s3d_bytes": 4890664,
+    "ratio": 1.7152288523603338,
+    "transform": "BYTE_SHUFFLE",
+    "codec": "lzma",
+    "encode_seconds": 30.83292269999947,
+    "decode_seconds": 0.2645830000001297,
+    "lossless": true
+  }
+]
