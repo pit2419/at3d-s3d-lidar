@@ -25,9 +25,11 @@ def register_plugin() -> None:
     if h5py.h5z.filter_avail(HDF5_S3D_FILTER_ID):
         return
     # h5py's wheel bundles hdf5.dll; the plugin also imports libblosc2.dll.
+    blosc_dir = os.path.dirname(blosc2.__file__)
     for dll_dir in (
         os.path.dirname(PLUGIN_DLL),
-        os.path.dirname(blosc2.__file__),
+        blosc_dir,
+        os.path.join(blosc_dir, "lib"),
         os.path.dirname(h5py.__file__),
     ):
         try:
