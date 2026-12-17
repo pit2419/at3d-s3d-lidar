@@ -15,6 +15,10 @@ lossless compression engines:
 The focused S3D-only repository is:
 <https://github.com/pit2419/s3d-lossless>.
 
+Project page: <https://pit2419.github.io/s3d-lossless/>  
+Technical blog: <https://github.com/pit2419/s3d-lossless/blob/main/blog/introducing-s3d.md>  
+Benchmarks: <https://github.com/pit2419/s3d-lossless/blob/main/BENCHMARKS.md>
+
 ## Layout
 
 ```text
