@@ -547,7 +547,7 @@ archive_max 36,431,932 163.995 s   1.907 s     0.66 MB/s  56.5 MB/s
 
 `fast` 已经和 Blosc2 自身的 Zstd3+shuffle 速度/体积基本一致；`archive` 仍保留
 LZMA2 小体积优势，但默认 `archive_preset=5` 的多线程 7-Zip LZMA2 路线已把
-9 个体数据的编码时间从 164 秒降到 30 秒，体积只增加约 2%。旧的穷举
+9 个体数据的编码时间从 164 秒降到 30 秒，体积只增加约 2%。旧的 Top-K
 LZMA 路径保留为 `archive_max`。`structured_engine.py` 命令行默认使用 `fast`，
 需要归档时传 `--profile archive --archive-preset 5`；报告在
 `s3d_profiles_report.json`。

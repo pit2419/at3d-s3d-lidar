@@ -56,8 +56,34 @@ try:
                     out[z, x, y] = residual[z, x, y] + p
         return out
 
+    @njit(cache=True)
+    def _lorenzo3d_forward_numba(a: np.ndarray) -> np.ndarray:
+        nz, nx, ny = a.shape
+        out = np.empty((nz, nx, ny), dtype=np.int64)
+        for z in range(nz):
+            for x in range(nx):
+                for y in range(ny):
+                    p = 0
+                    if x > 0:
+                        p += a[z, x - 1, y]
+                    if y > 0:
+                        p += a[z, x, y - 1]
+                    if z > 0:
+                        p += a[z - 1, x, y]
+                    if x > 0 and y > 0:
+                        p -= a[z, x - 1, y - 1]
+                    if x > 0 and z > 0:
+                        p -= a[z - 1, x - 1, y]
+                    if y > 0 and z > 0:
+                        p -= a[z - 1, x, y - 1]
+                    if x > 0 and y > 0 and z > 0:
+                        p += a[z - 1, x - 1, y - 1]
+                    out[z, x, y] = a[z, x, y] - p
+        return out
+
     HAS_NUMBA = True
 except Exception:  # pragma: no cover
+    _lorenzo3d_forward_numba = None
     _lorenzo3d_inverse_numba = None
     HAS_NUMBA = False
 
@@ -155,6 +181,25 @@ def bitunshuffle(data: bytes, elem_size: int) -> bytes:
     return np.packbits(mat, axis=1, bitorder="little").tobytes()
 
 
+def byte_shuffle_array(arr: np.ndarray) -> bytes:
+    """Byte shuffle directly from a contiguous array without a bytes copy."""
+    a = np.ascontiguousarray(arr)
+    if a.dtype.itemsize <= 1:
+        return a.tobytes()
+    raw = a.reshape(-1).view(np.uint8).reshape(-1, a.dtype.itemsize)
+    return np.ascontiguousarray(raw.T).tobytes()
+
+
+def bitshuffle_array(arr: np.ndarray) -> bytes:
+    """Bitshuffle from an array view; avoids an input tobytes() copy."""
+    a = np.ascontiguousarray(arr)
+    elem_size = a.dtype.itemsize
+    n_elements = a.size
+    raw = a.reshape(-1).view(np.uint8).reshape(n_elements, elem_size)
+    bits = np.unpackbits(raw, axis=1, bitorder="little")
+    return np.packbits(bits.T.reshape(-1), bitorder="little").tobytes()
+
+
 # ---------------------------------------------------------------------------
 # 3-D Lorenzo predictor
 # ---------------------------------------------------------------------------
@@ -185,6 +230,9 @@ def lorenzo3d_forward(arr: np.ndarray) -> np.ndarray | None:
         return None
     if arr.dtype.itemsize not in LORENZO_RESIDUAL_DTYPE:
         return None
+    if HAS_NUMBA:
+        residual = _lorenzo3d_forward_numba(arr.astype(np.int64, copy=False))
+        return residual.astype(LORENZO_RESIDUAL_DTYPE[arr.dtype.itemsize])
     a = arr.astype(np.int64)
     p = (
         _shifted(a, {1})
@@ -306,13 +354,12 @@ def sparse_decode(payload: bytes, shape: tuple[int, int, int], dtype: np.dtype) 
 
 
 def apply_transform(arr: np.ndarray, transform: int) -> bytes | None:
-    data = np.ascontiguousarray(arr).tobytes()
     if transform == 0:
-        return data
+        return np.ascontiguousarray(arr).tobytes()
     if transform == 1:
-        return byte_shuffle(data, arr.dtype.itemsize)
+        return byte_shuffle_array(arr)
     if transform == 2:
-        return bitshuffle(data, arr.dtype.itemsize)
+        return bitshuffle_array(arr)
     if transform == 3:
         residual = lorenzo3d_forward(arr)
         return None if residual is None else np.ascontiguousarray(residual).tobytes()
@@ -369,8 +416,6 @@ def compress_raw(
     expected = nx * ny * nz * dtype.itemsize
     if len(data) != expected:
         raise ValueError(f"raw size {len(data)} != shape*dtype size {expected}")
-    # flat C order is z outer, x middle, y inner (same convention as AT3D)
-    arr = np.frombuffer(data, dtype=dtype).reshape(nz, nx, ny).copy()
     crc = zlib.crc32(data) & 0xFFFFFFFF
 
     # Native fast path: use Blosc2's C-level shuffle + Zstd backend directly.
@@ -419,6 +464,10 @@ def compress_raw(
             "profile": profile,
         }
         return header + best_payload, info
+
+    # Flat C order is z outer, x middle, y inner.  Use a read-only view:
+    # transforms below never mutate the input, so a full copy is unnecessary.
+    arr = np.frombuffer(data, dtype=dtype).reshape(nz, nx, ny)
 
     # Fast archive path: pick the best transform with a cheap zlib estimate,
     # then compress once with 7-Zip's multithreaded LZMA2 backend.

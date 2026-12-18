@@ -49,15 +49,17 @@ PROFILE_CODECS = {
 
 
 def xor_delta_field(data: bytes) -> bytes:
-    u = np.frombuffer(data, dtype="<u4").astype(np.uint32, copy=True)
-    d = u.copy()
-    d[1:] = u[1:] ^ u[:-1]
+    u = np.frombuffer(data, dtype="<u4").astype(np.uint32, copy=False)
+    d = np.empty_like(u)
+    if u.size:
+        d[0] = u[0]
+        np.bitwise_xor(u[1:], u[:-1], out=d[1:])
     return d.astype("<u4").tobytes()
 
 
 def xor_undo_field(data: bytes) -> bytes:
-    d = np.frombuffer(data, dtype="<u4").astype(np.uint32, copy=True)
-    return np.bitwise_xor.accumulate(d).astype("<u4").tobytes()
+    u = np.frombuffer(data, dtype="<u4").astype(np.uint32, copy=False)
+    return np.bitwise_xor.accumulate(u).astype("<u4").tobytes()
 
 
 def encode_one(data: bytes, codec: int) -> bytes:
