@@ -834,7 +834,7 @@ def compress_file(
     selection: str = "fast",
     fast_candidates: int = 1,
     min_gain_pct: float = 2.0,
-    jobs: int = 1,
+    jobs: int = 0,
 ) -> dict:
     validate_config(cfg)
     if selection not in ("full", "fast"):
@@ -1320,8 +1320,8 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     p_compress.add_argument(
         "--jobs",
         type=int,
-        default=1,
-        help="number of block worker threads (default 1; 0 = auto up to 4)",
+        default=0,
+        help="number of block worker threads (default 0 = auto up to 4)",
     )
     p_compress.add_argument(
         "--resume",

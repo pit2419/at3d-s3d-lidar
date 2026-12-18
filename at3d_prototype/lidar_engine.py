@@ -62,6 +62,22 @@ def xor_undo_field(data: bytes) -> bytes:
     return np.bitwise_xor.accumulate(u).astype("<u4").tobytes()
 
 
+def _field_sample(data: bytes, target_bytes: int) -> bytes:
+    """Take three spread contiguous blocks from a field for cheap ranking."""
+    if target_bytes <= 0 or len(data) <= target_bytes * 2:
+        return data
+    points = len(data) // 4
+    block_points = max(1, (target_bytes // 4) // 3)
+    starts = [
+        0,
+        max(0, points // 2 - block_points // 2),
+        max(0, points - block_points),
+    ]
+    return b"".join(
+        data[start * 4 : (start + block_points) * 4] for start in starts
+    )
+
+
 def encode_one(data: bytes, codec: int) -> bytes:
     if codec == CODEC_STORE:
         return data
@@ -98,7 +114,12 @@ def decode_block(data: bytes, codec: int, size: int) -> bytes:
     raise ValueError(f"unknown codec: {codec}")
 
 
-def compress_file(input_path: str, output_path: str, profile: str = "balanced") -> dict:
+def compress_file(
+    input_path: str,
+    output_path: str,
+    profile: str = "balanced",
+    sample_bytes: int = 64 * 1024,
+) -> dict:
     if profile not in PROFILE_CODECS:
         raise ValueError(f"unknown profile: {profile}")
     codecs = PROFILE_CODECS[profile]
@@ -112,14 +133,30 @@ def compress_file(input_path: str, output_path: str, profile: str = "balanced") 
     records = []
     total_payload = 0
     for field in fields:
-        candidates = []
-        for transform, transformed in (
-            (0, field),
-            (1, xor_delta_field(field)),
-        ):
+        if sample_bytes > 0 and len(field) > sample_bytes * 2:
+            sample = _field_sample(field, sample_bytes)
+            sample_scores = []
+            for transform, transformed in (
+                (0, sample),
+                (1, xor_delta_field(sample)),
+            ):
+                for codec in codecs:
+                    sample_scores.append((len(encode_one(transformed, codec)), transform))
+            chosen_transform = min(sample_scores, key=lambda item: (item[0], item[1]))[1]
+            candidates = [(len(field), 0, CODEC_STORE, field)]
+            transformed = field if chosen_transform == 0 else xor_delta_field(field)
             for codec in codecs:
                 payload = encode_one(transformed, codec)
-                candidates.append((len(payload), transform, codec, payload))
+                candidates.append((len(payload), chosen_transform, codec, payload))
+        else:
+            candidates = []
+            for transform, transformed in (
+                (0, field),
+                (1, xor_delta_field(field)),
+            ):
+                for codec in codecs:
+                    payload = encode_one(transformed, codec)
+                    candidates.append((len(payload), transform, codec, payload))
         size, transform, codec, payload = min(candidates, key=lambda x: x[0])
         records.append((transform, codec, payload))
         total_payload += size
@@ -194,6 +231,7 @@ def main(argv=None) -> int:
     pc.add_argument("input")
     pc.add_argument("output")
     pc.add_argument("--profile", choices=tuple(PROFILE_CODECS), default="balanced")
+    pc.add_argument("--sample-kb", type=float, default=64.0)
     pd = sub.add_parser("decompress")
     pd.add_argument("input")
     pd.add_argument("output")
@@ -202,7 +240,12 @@ def main(argv=None) -> int:
         if args.cmd == "compress":
             print(
                 json.dumps(
-                    compress_file(args.input, args.output, profile=args.profile),
+                    compress_file(
+                        args.input,
+                        args.output,
+                        profile=args.profile,
+                        sample_bytes=int(args.sample_kb * 1024),
+                    ),
                     ensure_ascii=False,
                     indent=2,
                 )

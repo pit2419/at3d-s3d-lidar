@@ -6,7 +6,8 @@
 - 候选变换：`NONE_FILTER`（不做三维预处理）、`XOR_X/Y/Z/XY/XZ/YZ/XYZ`、`DICT_3D`；
 - 候选后端：`STORE`、`zlib`、`lzma`、`lzma_x86`、`bz2`、`zstd`；
 - 每块默认采用两阶段选择：`--selection fast` 用 zlib level 1 估算并保留前 1 个非基线变换，再完整试算；`--selection full` 会完整试算所有候选；默认要求变换至少比直接压缩基线好 2%（`--min-gain-pct`，可调）；
-- 多线程区块编码：`--jobs N`，默认单线程，`0` 表示自动最多 4 线程；
+- 多线程区块编码：`--jobs N`，默认 `0` 表示自动最多 4 线程；
+- 编码器按档位筛选：`--profile fast|balanced|archive`，默认 `archive` 保持全部编码器；
 - 每个区块保留 `NONE_FILTER + STORE` 的直接保存兜底；
 - 整文件基线：对不超过阈值的文件，再试一次整文件压缩，若比所有区块方案小就改用整文件容器；
 - PE 文件（`MZ` 开头）的整文件基线会额外尝试 `lzma_x86`（Python LZMA 的 x86 BCJ 过滤链）；
@@ -62,7 +63,8 @@ python at3d.py info output.at3d --json
 - 默认 `--modes NONE_FILTER,XOR_X,XOR_Y,XOR_Z,XOR_XYZ,DICT_3D`
 - 默认 `--codecs auto`：`STORE,zlib,lzma,bz2`，检测到 `zstandard` 时再加 `zstd`
 - 默认尝试整文件基线；可用 `--no-whole-file` 关闭，`--whole-max-mb` 控制上限（默认 512 MiB）
-- 默认 `--selection fast --fast-candidates 1 --min-gain-pct 2.0 --jobs 1`
+- 默认 `--selection fast --fast-candidates 1 --min-gain-pct 2.0 --jobs 0`
+- 默认 `--profile archive`（全部编码器）；快速档用 `--profile fast`
 
 自定义示例：
 

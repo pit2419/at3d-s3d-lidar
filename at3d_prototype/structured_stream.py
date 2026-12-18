@@ -46,6 +46,8 @@ def compress_stream(
     fast_candidates: int = 2,
     profile: str = "fast",
     max_new_chunks: int | None = None,
+    flush_every: int = 4,
+    fsync: bool = False,
 ) -> dict:
     if dtype_name not in s3d.DTYPES:
         raise ValueError(f"unknown dtype: {dtype_name}")
@@ -56,6 +58,8 @@ def compress_stream(
         chunk_z = max(1, min(nz, int(target_chunk_bytes) // layer_bytes))
     if chunk_z <= 0:
         raise ValueError("chunk_z must be positive")
+    if flush_every < 0:
+        raise ValueError("flush_every must be non-negative")
     if transforms is None:
         transforms = tuple(sorted(s3d.TRANSFORM_NAMES))
     if codecs is None:
@@ -121,9 +125,15 @@ def compress_stream(
             )
             pf.write(CHUNK_LEN.pack(len(blob)))
             pf.write(blob)
-            pf.flush()
             completed = index + 1
             new_chunks += 1
+            if flush_every and completed % flush_every == 0:
+                pf.flush()
+                if fsync:
+                    os.fsync(pf.fileno())
+        pf.flush()
+        if fsync:
+            os.fsync(pf.fileno())
     complete = completed == chunk_count
     if complete:
         os.replace(part_path, output_path)
@@ -189,6 +199,8 @@ def main(argv: list[str] | None = None) -> int:
     pc.add_argument("--chunk-z", type=int, default=None)
     pc.add_argument("--target-chunk-mb", type=float, default=8.0)
     pc.add_argument("--profile", choices=("fast", "balanced", "archive"), default="fast")
+    pc.add_argument("--flush-every", type=int, default=4)
+    pc.add_argument("--fsync", action="store_true")
     pc.add_argument("--resume", action="store_true")
     pd = sub.add_parser("decompress")
     pd.add_argument("input")
@@ -204,6 +216,8 @@ def main(argv: list[str] | None = None) -> int:
                 chunk_z=args.chunk_z,
                 target_chunk_bytes=int(args.target_chunk_mb * 1024 * 1024),
                 profile=args.profile,
+                flush_every=args.flush_every,
+                fsync=args.fsync,
             )
             print(json.dumps(info, ensure_ascii=False, indent=2))
         else:
