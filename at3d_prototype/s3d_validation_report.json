@@ -11,31 +11,31 @@
       "raw_bytes": 67650,
       "fast": {
         "bytes": 56255,
-        "seconds": 0.0007525999972131103,
+        "seconds": 0.0007165999995777383,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "balanced": {
         "bytes": 56255,
-        "seconds": 0.0010913999976764899,
+        "seconds": 0.0014289000000644592,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "archive": {
         "bytes": 54914,
-        "seconds": 0.060396000000764616,
+        "seconds": 0.05995340000026772,
         "lossless": true,
         "transform": "BYTE_SHUFFLE",
         "codec": "7z_lzma2"
       },
       "archive_max": {
-        "bytes": 54384,
-        "seconds": 0.09670039999764413,
+        "bytes": 54914,
+        "seconds": 0.44733889999952225,
         "lossless": true,
         "transform": "BYTE_SHUFFLE",
-        "codec": "lzma"
+        "codec": "7z_lzma2"
       }
     },
     {
@@ -49,31 +49,31 @@
       "raw_bytes": 589824,
       "fast": {
         "bytes": 135807,
-        "seconds": 0.003262999998696614,
+        "seconds": 0.002719000000070082,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "balanced": {
         "bytes": 135807,
-        "seconds": 0.0065591000020504,
+        "seconds": 0.005961400000160211,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "archive": {
         "bytes": 126962,
-        "seconds": 0.09960409999985131,
+        "seconds": 0.08523220000006404,
         "lossless": true,
         "transform": "BYTE_SHUFFLE",
         "codec": "7z_lzma2"
       },
       "archive_max": {
-        "bytes": 126840,
-        "seconds": 0.4093498999973235,
+        "bytes": 126724,
+        "seconds": 0.17131119999976363,
         "lossless": true,
         "transform": "BYTE_SHUFFLE",
-        "codec": "lzma"
+        "codec": "7z_lzma2"
       }
     },
     {
@@ -87,31 +87,31 @@
       "raw_bytes": 48048,
       "fast": {
         "bytes": 14553,
-        "seconds": 0.000753100001020357,
+        "seconds": 0.0007635000001755543,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "balanced": {
         "bytes": 14553,
-        "seconds": 0.0011112000029243063,
+        "seconds": 0.0012097999997422448,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "archive": {
         "bytes": 13364,
-        "seconds": 0.040220299997599795,
+        "seconds": 0.040146500000446395,
         "lossless": true,
         "transform": "SPARSE",
         "codec": "7z_lzma2"
       },
       "archive_max": {
-        "bytes": 13320,
-        "seconds": 0.04632800000035786,
+        "bytes": 13405,
+        "seconds": 0.07240839999940363,
         "lossless": true,
         "transform": "SPARSE",
-        "codec": "lzma"
+        "codec": "7z_lzma2"
       }
     },
     {
@@ -125,31 +125,31 @@
       "raw_bytes": 4284,
       "fast": {
         "bytes": 3372,
-        "seconds": 0.00038859999767737463,
+        "seconds": 0.00017279999974562088,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "balanced": {
         "bytes": 3372,
-        "seconds": 0.00028670000028796494,
+        "seconds": 0.00027009999939764384,
         "lossless": true,
         "transform": "NONE",
         "codec": "blosc2"
       },
       "archive": {
         "bytes": 3324,
-        "seconds": 0.03709230000094976,
+        "seconds": 0.03563459999986662,
         "lossless": true,
         "transform": "BYTE_SHUFFLE",
         "codec": "7z_lzma2"
       },
       "archive_max": {
-        "bytes": 3252,
-        "seconds": 0.01849439999932656,
+        "bytes": 3322,
+        "seconds": 0.06051019999995333,
         "lossless": true,
         "transform": "BYTE_SHUFFLE",
-        "codec": "lzma"
+        "codec": "7z_lzma2"
       }
     }
   ],
@@ -405,5 +405,6 @@
         "seconds": 2.721977999997762
       }
     }
-  ]
+  ],
+  "note": "heldout refreshed for v1.0.0-beta.5 archive_max multithreaded 7-Zip path"
 }
