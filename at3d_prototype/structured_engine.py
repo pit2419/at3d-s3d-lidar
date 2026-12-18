@@ -81,10 +81,33 @@ try:
                     out[z, x, y] = a[z, x, y] - p
         return out
 
+    @njit(cache=True)
+    def _bitshuffle_numba(raw: np.ndarray) -> np.ndarray:
+        n, elem_size = raw.shape
+        out = np.zeros(n * elem_size, dtype=np.uint8)
+        for i in range(n):
+            for b in range(elem_size * 8):
+                if (raw[i, b >> 3] >> (b & 7)) & 1:
+                    pos = b * n + i
+                    out[pos >> 3] |= 1 << (pos & 7)
+        return out
+
+    @njit(cache=True)
+    def _bitunshuffle_numba(data: np.ndarray, n: int, elem_size: int) -> np.ndarray:
+        out = np.zeros((n, elem_size), dtype=np.uint8)
+        for b in range(elem_size * 8):
+            for i in range(n):
+                pos = b * n + i
+                if (data[pos >> 3] >> (pos & 7)) & 1:
+                    out[i, b >> 3] |= 1 << (b & 7)
+        return out
+
     HAS_NUMBA = True
 except Exception:  # pragma: no cover
     _lorenzo3d_forward_numba = None
     _lorenzo3d_inverse_numba = None
+    _bitshuffle_numba = None
+    _bitunshuffle_numba = None
     HAS_NUMBA = False
 
 MAGIC = b"S3D1"
@@ -162,6 +185,10 @@ def byte_unshuffle(data: bytes, elem_size: int) -> bytes:
 def bitshuffle(data: bytes, elem_size: int) -> bytes:
     if len(data) % elem_size:
         raise ValueError("data length is not a multiple of element size")
+    if HAS_NUMBA:
+        n_elements = len(data) // elem_size
+        raw = np.frombuffer(data, dtype=np.uint8).reshape(n_elements, elem_size)
+        return _bitshuffle_numba(raw).tobytes()
     n_elements = len(data) // elem_size
     arr = np.frombuffer(data, dtype=np.uint8).reshape(n_elements, elem_size)
     bits = np.unpackbits(arr, axis=1, bitorder="little")  # (N, E*8)
@@ -173,6 +200,9 @@ def bitunshuffle(data: bytes, elem_size: int) -> bytes:
     if len(data) % elem_size:
         raise ValueError("data length is not a multiple of element size")
     n_elements = len(data) // elem_size
+    if HAS_NUMBA:
+        raw = np.frombuffer(data, dtype=np.uint8)
+        return _bitunshuffle_numba(raw, n_elements, elem_size).tobytes()
     bit_width = elem_size * 8
     bits = np.unpackbits(np.frombuffer(data, dtype=np.uint8), bitorder="little")
     if bits.size != bit_width * n_elements:
@@ -196,6 +226,8 @@ def bitshuffle_array(arr: np.ndarray) -> bytes:
     elem_size = a.dtype.itemsize
     n_elements = a.size
     raw = a.reshape(-1).view(np.uint8).reshape(n_elements, elem_size)
+    if HAS_NUMBA:
+        return _bitshuffle_numba(raw).tobytes()
     bits = np.unpackbits(raw, axis=1, bitorder="little")
     return np.packbits(bits.T.reshape(-1), bitorder="little").tobytes()
 
@@ -421,8 +453,11 @@ def compress_raw(
 ) -> tuple[bytes, dict]:
     if selection not in ("fast", "full"):
         raise ValueError("selection must be 'fast' or 'full'")
-    if profile not in ("fast", "balanced", "archive", "archive_max"):
-        raise ValueError("profile must be 'fast', 'balanced', 'archive' or 'archive_max'")
+    if profile not in ("fast", "balanced", "archive", "archive_max", "archive_max_legacy"):
+        raise ValueError(
+            "profile must be 'fast', 'balanced', 'archive', 'archive_max' "
+            "or 'archive_max_legacy'"
+        )
     if dtype_name not in DTYPES:
         raise ValueError(f"unknown dtype: {dtype_name}")
     dtype_code, dtype = DTYPES[dtype_name]
@@ -483,19 +518,25 @@ def compress_raw(
     # transforms below never mutate the input, so a full copy is unnecessary.
     arr = np.frombuffer(data, dtype=dtype).reshape(nz, nx, ny)
 
-    # Fast archive path: pick the best transform with a cheap zlib estimate,
-    # then compress once with 7-Zip's multithreaded LZMA2 backend.
-    if profile == "archive" and at.seven_zip_available():
-        # For speed, the archive profile considers only the two cheap and
-        # usually winning transforms (byte shuffle / no filter), plus sparse
-        # for genuinely sparse arrays.  Use archive_max for the exhaustive
-        # legacy candidate set.
+    # Native archive path: rank transforms on a bounded sample, then use
+    # 7-Zip's multithreaded LZMA2 backend.  archive_max evaluates two ranked
+    # candidates with preset 9; archive evaluates one with the requested preset.
+    if profile in ("archive", "archive_max") and at.seven_zip_available():
         candidate_transforms = [0]
-        if 1 in transforms:
-            candidate_transforms.append(1)
-        if 4 in transforms:
-            if arr.size < 100_000 or int(np.count_nonzero(arr)) <= int(arr.size * 0.05):
-                candidate_transforms.append(4)
+        if profile == "archive":
+            if 1 in transforms:
+                candidate_transforms.append(1)
+            if 4 in transforms:
+                if arr.size < 100_000 or int(np.count_nonzero(arr)) <= int(arr.size * 0.05):
+                    candidate_transforms.append(4)
+        else:
+            for transform in (1, 2, 3, 4):
+                if transform not in transforms:
+                    continue
+                if transform == 4 and arr.size >= 100_000:
+                    if int(np.count_nonzero(arr)) > int(arr.size * 0.35):
+                        continue
+                candidate_transforms.append(transform)
         sample = _ranking_sample(arr, ranking_sample_bytes)
         ranking_source = data if sample is None else sample.tobytes()
         ranked = [(0, len(zlib.compress(ranking_source, 1)))]
@@ -506,19 +547,25 @@ def compress_raw(
             if transformed is None:
                 continue
             ranked.append((transform, len(zlib.compress(transformed, 1))))
-        transform, _estimate = min(ranked, key=lambda item: item[1])
-        transformed = data if transform == 0 else apply_transform(arr, transform)
-        if transformed is None:
-            transform = 0
-            transformed = data
+        ranked.sort(key=lambda item: item[1])
+        if profile == "archive_max":
+            chosen_transforms = [transform for transform, _ in ranked[:2]]
+            preset = 9
+        else:
+            chosen_transforms = [ranked[0][0]]
+            preset = archive_preset
         best_transform = 0
         best_codec = at.CODEC_STORE
         best_payload = data
-        payload = at._seven_zip_compress(transformed, preset=archive_preset)
-        if len(payload) < len(best_payload):
-            best_transform = transform
-            best_codec = at.CODEC_7Z_LZMA2
-            best_payload = payload
+        for transform in chosen_transforms:
+            transformed = data if transform == 0 else apply_transform(arr, transform)
+            if transformed is None:
+                continue
+            payload = at._seven_zip_compress(transformed, preset=preset)
+            if len(payload) < len(best_payload):
+                best_transform = transform
+                best_codec = at.CODEC_7Z_LZMA2
+                best_payload = payload
         header = HEADER_STRUCT.pack(
             MAGIC,
             VERSION,

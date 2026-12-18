@@ -157,6 +157,12 @@ DEFAULT_CODECS = (
     CODEC_BZ2,
 ) + ((CODEC_ZSTD,) if zstd is not None else ())
 
+AT3D_PROFILE_CODECS = {
+    "fast": (CODEC_STORE, CODEC_ZSTD, CODEC_ZLIB),
+    "balanced": (CODEC_STORE, CODEC_ZSTD, CODEC_ZLIB, CODEC_LZMA),
+    "archive": DEFAULT_CODECS,
+}
+
 # grid shape is (nz, nx, ny)
 AXIS_INDEX = {"x": 1, "y": 2, "z": 0}
 
@@ -1236,6 +1242,11 @@ def build_config(args) -> Config:
     shape = parse_shape(args.shape, unit)
     modes = parse_modes(args.modes)
     codecs = parse_codecs(args.codecs)
+    profile = getattr(args, "profile", "archive")
+    if profile not in AT3D_PROFILE_CODECS:
+        raise ValueError(f"unknown profile: {profile}")
+    allowed = set(AT3D_PROFILE_CODECS[profile])
+    codecs = tuple(c for c in codecs if c in allowed) or (CODEC_STORE,)
     return Config(
         unit=unit,
         shape=shape,
@@ -1270,6 +1281,12 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         "--codecs",
         default="auto",
         help="auto or comma-separated: STORE,zlib,lzma,bz2,lzma_x86,zstd",
+    )
+    p_compress.add_argument(
+        "--profile",
+        choices=("fast", "balanced", "archive"),
+        default="archive",
+        help="limit encoder candidates: fast (store/zstd/zlib), balanced (+lzma), archive (all)",
     )
     p_compress.add_argument(
         "--no-whole-file",

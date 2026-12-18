@@ -539,16 +539,18 @@ shuffle/Zstd 后端，容器仍是 S3D（`codec=blosc2`）：
 
 ```text
 profile    输出字节     编码时间   解码时间   编码速度    解码速度
-fast       42,223,173    0.858 s   0.217 s   125.6 MB/s  496.2 MB/s
-balanced   42,160,403    1.327 s   0.212 s    81.2 MB/s  507.9 MB/s
-archive    37,180,580   30.092 s   2.391 s     3.58 MB/s  45.1 MB/s
-archive_max 36,431,932 163.995 s   1.907 s     0.66 MB/s  56.5 MB/s
+fast       42,223,173    0.881 s   0.234 s   122.3 MB/s  460.7 MB/s
+balanced   42,160,403    1.299 s   0.213 s    83.0 MB/s  505.4 MB/s
+archive    37,180,580   25.430 s   2.198 s     4.24 MB/s  49.0 MB/s
+archive_max 36,941,159  41.770 s   2.147 s     2.58 MB/s  50.2 MB/s
 ```
 
 `fast` 已经和 Blosc2 自身的 Zstd3+shuffle 速度/体积基本一致；`archive` 仍保留
 LZMA2 小体积优势，但默认 `archive_preset=5` 的多线程 7-Zip LZMA2 路线已把
-9 个体数据的编码时间从 164 秒降到 30 秒，体积只增加约 2%。旧的 Top-K
-LZMA 路径保留为 `archive_max`。`structured_engine.py` 命令行默认使用 `fast`，
+9 个体数据的编码时间从 164 秒降到约 25 秒，体积只增加约 0.65%。
+`archive_max` 现在也对抽样排序后的两个候选使用 7-Zip 多线程 LZMA2
+preset 9，约 42 秒；旧 Python LZMA Top-K 路径保留为 `archive_max_legacy`。
+`structured_engine.py` 命令行默认使用 `fast`，
 需要归档时传 `--profile archive --archive-preset 5`；报告在
 `s3d_profiles_report.json`。
 

@@ -63,8 +63,11 @@ def compress(
         if dtype is None or shape is None:
             raise ValueError("dtype and shape are required for bytes input")
     mode = mode.lower()
-    if mode not in ("fast", "balanced", "archive", "archive_max"):
-        raise ValueError("mode must be fast, balanced, archive, or archive_max")
+    if mode not in ("fast", "balanced", "archive", "archive_max", "archive_max_legacy"):
+        raise ValueError(
+            "mode must be fast, balanced, archive, archive_max, "
+            "or archive_max_legacy"
+        )
     blob, _info = _engine.compress_raw(
         raw,
         dtype,
