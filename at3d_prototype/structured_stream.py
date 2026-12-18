@@ -38,7 +38,8 @@ def compress_stream(
     output_path: str,
     dtype_name: str,
     shape: tuple[int, int, int],
-    chunk_z: int = 16,
+    chunk_z: int | None = None,
+    target_chunk_bytes: int = 8 * 1024 * 1024,
     transforms: tuple[int, ...] | None = None,
     codecs: tuple[int, ...] | None = None,
     selection: str = "fast",
@@ -50,6 +51,9 @@ def compress_stream(
         raise ValueError(f"unknown dtype: {dtype_name}")
     dtype_code, dtype = s3d.DTYPES[dtype_name]
     nx, ny, nz = shape
+    if chunk_z is None:
+        layer_bytes = max(1, nx * ny * dtype.itemsize)
+        chunk_z = max(1, min(nz, int(target_chunk_bytes) // layer_bytes))
     if chunk_z <= 0:
         raise ValueError("chunk_z must be positive")
     if transforms is None:
@@ -182,7 +186,8 @@ def main(argv: list[str] | None = None) -> int:
     pc.add_argument("output")
     pc.add_argument("--dtype", required=True, choices=tuple(s3d.DTYPES))
     pc.add_argument("--shape", required=True, type=_parse_shape)
-    pc.add_argument("--chunk-z", type=int, default=16)
+    pc.add_argument("--chunk-z", type=int, default=None)
+    pc.add_argument("--target-chunk-mb", type=float, default=8.0)
     pc.add_argument("--profile", choices=("fast", "balanced", "archive"), default="fast")
     pc.add_argument("--resume", action="store_true")
     pd = sub.add_parser("decompress")
@@ -197,6 +202,7 @@ def main(argv: list[str] | None = None) -> int:
                 args.dtype,
                 args.shape,
                 chunk_z=args.chunk_z,
+                target_chunk_bytes=int(args.target_chunk_mb * 1024 * 1024),
                 profile=args.profile,
             )
             print(json.dumps(info, ensure_ascii=False, indent=2))

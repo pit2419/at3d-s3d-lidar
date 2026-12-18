@@ -368,6 +368,19 @@ def apply_transform(arr: np.ndarray, transform: int) -> bytes | None:
     raise ValueError(f"unknown transform: {transform}")
 
 
+def _ranking_sample(arr: np.ndarray, target_bytes: int) -> np.ndarray | None:
+    """Return bounded, spatially spread z-layers for cheap candidate ranking."""
+    if target_bytes <= 0 or arr.nbytes <= target_bytes * 2:
+        return None
+    nz, nx, ny = arr.shape
+    layer_bytes = max(1, nx * ny * arr.dtype.itemsize)
+    count = max(1, min(nz, target_bytes // layer_bytes))
+    if count >= nz:
+        return None
+    indices = np.linspace(0, nz - 1, num=count, dtype=np.int64)
+    return np.ascontiguousarray(arr[indices])
+
+
 def undo_transform(
     payload: bytes, transform: int, dtype: np.dtype, shape: tuple[int, int, int]
 ) -> bytes:
@@ -404,6 +417,7 @@ def compress_raw(
     fast_candidates: int = 2,
     profile: str = "archive",
     archive_preset: int = 5,
+    ranking_sample_bytes: int = 1024 * 1024,
 ) -> tuple[bytes, dict]:
     if selection not in ("fast", "full"):
         raise ValueError("selection must be 'fast' or 'full'")
@@ -482,15 +496,21 @@ def compress_raw(
         if 4 in transforms:
             if arr.size < 100_000 or int(np.count_nonzero(arr)) <= int(arr.size * 0.05):
                 candidate_transforms.append(4)
-        ranked = [(0, data, len(zlib.compress(data, 1)))]
+        sample = _ranking_sample(arr, ranking_sample_bytes)
+        ranking_source = data if sample is None else sample.tobytes()
+        ranked = [(0, len(zlib.compress(ranking_source, 1)))]
         for transform in candidate_transforms:
             if transform == 0:
                 continue
-            transformed = apply_transform(arr, transform)
+            transformed = apply_transform(arr if sample is None else sample, transform)
             if transformed is None:
                 continue
-            ranked.append((transform, transformed, len(zlib.compress(transformed, 1))))
-        transform, transformed, _estimate = min(ranked, key=lambda item: item[2])
+            ranked.append((transform, len(zlib.compress(transformed, 1))))
+        transform, _estimate = min(ranked, key=lambda item: item[1])
+        transformed = data if transform == 0 else apply_transform(arr, transform)
+        if transformed is None:
+            transform = 0
+            transformed = data
         best_transform = 0
         best_codec = at.CODEC_STORE
         best_payload = data

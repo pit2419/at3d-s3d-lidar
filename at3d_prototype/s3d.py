@@ -38,6 +38,8 @@ def compress(
     mode: str = "fast",
     *,
     archive_preset: int = 5,
+    selection: str = "fast",
+    fast_candidates: int = 2,
 ) -> bytes:
     """Compress bytes or an ndarray into an S3D V1 blob.
 
@@ -69,6 +71,8 @@ def compress(
         tuple(int(x) for x in shape),
         tuple(sorted(_engine.TRANSFORM_NAMES)),
         _at.DEFAULT_CODECS,
+        selection=selection,
+        fast_candidates=fast_candidates,
         profile=mode,
         archive_preset=archive_preset,
     )
@@ -88,10 +92,20 @@ def compress_file(
     mode: str = "fast",
     *,
     archive_preset: int = 5,
+    selection: str = "fast",
+    fast_candidates: int = 2,
 ) -> dict:
     with open(input_path, "rb") as f:
         data = f.read()
-    blob = compress(data, dtype, shape, mode, archive_preset=archive_preset)
+    blob = compress(
+        data,
+        dtype,
+        shape,
+        mode,
+        archive_preset=archive_preset,
+        selection=selection,
+        fast_candidates=fast_candidates,
+    )
     with open(output_path, "wb") as f:
         f.write(blob)
     return {"input": input_path, "output": output_path, "file_bytes": len(blob)}
